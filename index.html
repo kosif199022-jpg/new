@@ -431,6 +431,11 @@ nav{background:rgba(10,10,10,.88)}
 nav .tag{color:#d2d2d7;border-color:#ffffff44}
 @media(max-width:720px){nav{gap:12px}nav .tag{display:none}}
 @media(max-width:600px){nav a.cta{padding:8px 13px;font-size:13px}nav img{height:22px}}
+/* v2.5 ROOT FIX: the original `.hero>div{position:relative}` rule (specificity
+   0,1,1) was beating `.hero-bg{position:absolute}` (0,1,0), so the photo layer
+   rendered IN FLOW as a full-screen poster pushing the hero content a screen
+   down. This higher-specificity rule (0,2,1) puts it back behind the hero. */
+.hero>div.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
 /* hero: dimmer photo (baked-in product text disappears), faster entrance, logo sweep */
 .hero-bg img{opacity:.22;object-position:center 65%}
 .hero-bg::after{background:linear-gradient(180deg,rgba(0,0,0,.82),rgba(0,0,0,.42) 45%,#000 96%),radial-gradient(62% 46% at 50% 44%,rgba(0,0,0,.72),rgba(0,0,0,0) 70%)}
