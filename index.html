@@ -237,7 +237,7 @@ nav .tag{font-size:11px;color:#86868b;border:1px solid #ffffff2a;border-radius:9
 /* hero: real photo layer + Ken Burns, calligraphy stays on top */
 .hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.30;animation:kb 30s ease-in-out infinite alternate}
-.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.15) 45%,#000 96%)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.42) 45%,#000 96%),radial-gradient(58% 46% at 50% 56%,rgba(0,0,0,.5),transparent 75%)}
 @keyframes kb{from{transform:scale(1) translateY(0)}to{transform:scale(1.14) translateY(-1.5%)}}
 .hero .sub{max-width:34ch}
 .hero .meta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:30px;animation:up 1.2s 1.5s both}
