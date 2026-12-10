@@ -783,6 +783,313 @@ dialog#lbDlg::backdrop{background:rgba(3,2,5,.9);backdrop-filter:blur(14px)}
 body.present .lbox{height:clamp(18px,4.2vh,40px)}
 @media(prefers-reduced-motion:reduce){.hero-art{animation:none}.h.in-v.on,.statement h2.in-v.on,.close h2.in-v.on{animation:none}.lb-item:hover::before{animation:none}}
 
+/* === V11 · VISION 2030: THE ROAD TO 100 MILLION === */
+#v2030{position:relative;padding:clamp(84px,11vw,140px) 0;color:#fff;overflow:hidden;
+  background:radial-gradient(ellipse 85% 55% at 50% 0%,#2c0c10 0%,#0c0709 58%,#050507 100%)}
+body[data-grade="emerald"] #v2030{background:radial-gradient(ellipse 85% 55% at 50% 0%,#0b2a20 0%,#06100c 58%,#040706 100%)}
+body[data-grade="noir"] #v2030{background:radial-gradient(ellipse 85% 55% at 50% 0%,#1d1912 0%,#09090b 58%,#040405 100%)}
+#v2030::before{content:"";position:absolute;inset:-20% -10% auto;height:70%;background:radial-gradient(circle at 50% 30%,rgba(245,211,142,.13),transparent 60%);pointer-events:none}
+#v2030 .wrap{position:relative}
+.v30-gl{background:linear-gradient(100deg,#fff3d2 0%,#e8bf6a 45%,#fff0c8 62%,#c99a3e 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:v30sheen 7s ease-in-out infinite}
+@keyframes v30sheen{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+.v30-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:34px 0 22px}
+.v30-kpi{padding:20px 20px 18px;border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(245,211,142,.18);position:relative;overflow:hidden}
+.v30-kpi::after{content:"";position:absolute;inset:auto -30% -60% auto;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(245,211,142,.16),transparent 70%)}
+.v30-kpi small{display:block;font-size:13px;color:var(--dmute);font-weight:600}
+.v30-kpi b{display:block;font-size:clamp(28px,3.4vw,42px);font-weight:800;line-height:1.15;margin-top:6px;color:#fff}
+.v30-kpi b{white-space:nowrap}.v30-kpi b em{font-style:normal;font-size:.5em;color:var(--gold-hi);margin-inline-start:4px;font-weight:700}
+.v30-kpi>span{display:block;font-size:12.5px;color:rgba(255,244,214,.7);margin-top:4px}
+.v30-kpi.hero{border-color:rgba(245,211,142,.5);background:linear-gradient(160deg,rgba(232,191,106,.2),rgba(120,70,20,.08))}
+.v30-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:16px}
+.v30-card{padding:20px 20px 16px;border-radius:26px;background:rgba(255,255,255,.035);border:1px solid rgba(245,211,142,.16);box-shadow:0 30px 70px -36px rgba(0,0,0,.9)}
+.v30-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.v30-top h3{margin:0;font-size:18px;font-weight:700}
+.v30-top small{display:block;font-size:12.5px;color:var(--dmute);margin-top:2px}
+.v30-card svg{display:block;width:100%;height:auto;overflow:visible}
+.v30-card svg text{font-family:inherit}
+/* bars */
+.vb{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform 1.1s cubic-bezier(.22,1,.36,1),opacity .5s,filter .5s}
+#v30bars.on .vb{transform:scaleY(1)}
+.vb.fut{opacity:.22}
+.vb.act{filter:drop-shadow(0 0 18px rgba(245,211,142,.55))}
+.vlab{opacity:0;transition:opacity .6s .5s}
+#v30bars.on .vlab{opacity:1}
+.vlab.fut{opacity:.35!important}
+.vline{stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.2s cubic-bezier(.22,1,.36,1) .3s}
+#v30bars.on .vline{stroke-dashoffset:0}
+.vx{font-size:12px;font-weight:700;fill:#ffe8b3}
+.vchip{fill:rgba(245,211,142,.12);stroke:rgba(245,211,142,.4)}
+/* map */
+.mz{transition:opacity .9s}
+.mn{opacity:.12;transition:opacity .8s,transform .8s cubic-bezier(.22,1,.36,1);transform-box:fill-box;transform-origin:center;transform:scale(.6)}
+.mn.on{opacity:1;transform:scale(1)}
+.mn.build{opacity:.75;transform:scale(1)}
+.mn.build .fac{stroke-dasharray:4 3;fill:rgba(245,211,142,.08)}
+.mpulse{animation:mpulse 2.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes mpulse{0%{transform:scale(.6);opacity:.75}100%{transform:scale(2.4);opacity:0}}
+.mlink{stroke-dasharray:5 6;opacity:0;transition:opacity .8s}
+.mlink.on{opacity:.75;animation:mflow 1.4s linear infinite}
+@keyframes mflow{to{stroke-dashoffset:-22}}
+.mexp{stroke-dasharray:6 7;opacity:0;transition:opacity .8s,stroke-width .8s}
+.mexp.on{opacity:.9;animation:mflow 1.1s linear infinite}
+.mexp.big{stroke-width:3.2}
+.mtxt{font-size:13px;font-weight:700;fill:#fff3d6}
+.msub{font-size:10.5px;fill:#d9c9a8}
+.v30-count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.v30-count div{padding:10px 10px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);text-align:center}
+.v30-count small{display:block;font-size:11.5px;color:var(--dmute)}
+.v30-count b{display:block;font-size:17px;color:var(--gold-hi);margin-top:2px;transition:color .4s}
+/* roadmap */
+.v30-road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:16px;counter-reset:ph}
+.v30-ph{all:unset;box-sizing:border-box;position:relative;display:flex;flex-direction:column;justify-content:flex-start;cursor:pointer;padding:20px 18px 18px;border-radius:22px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);transition:background .4s,border-color .4s,transform .7s cubic-bezier(.22,1,.36,1),opacity .8s var(--d,0ms);overflow:hidden}
+.v30-ph:hover{transform:translateY(-3px);border-color:rgba(245,211,142,.3)}
+.v30-ph:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.v30-ph.act{background:linear-gradient(165deg,rgba(232,191,106,.18),rgba(90,30,20,.12));border-color:rgba(245,211,142,.55)}
+.v30-ph.done{border-color:rgba(245,211,142,.25)}
+.v30-ph .pp{position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#c99a3e,#ffe8b3);transform:scaleX(0);transform-origin:right;transition:transform .3s}
+.v30-ph.done .pp{transform:scaleX(1)}
+.v30-ph.act .pp{animation:ppfill var(--dur,3.4s) linear forwards}
+.v30-ph.act.still .pp{animation:none;transform:scaleX(1)}
+@keyframes ppfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.v30-ph small{font-size:12px;font-weight:700;color:var(--gold-hi)}
+.v30-ph .py{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:6px 0 4px}
+.v30-ph .py b{font-size:30px;font-weight:800;color:#fff}
+.v30-ph .py span{font-size:15px;font-weight:800;color:#f5d38e}
+.v30-ph h4{margin:0 0 10px;font-size:16.5px;font-weight:700;color:#fff}
+.v30-ph ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.v30-ph li{position:relative;padding-inline-start:18px;font-size:13.5px;line-height:1.55;color:rgba(255,244,214,.8)}
+.v30-ph li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:7px;height:7px;border-radius:2px;transform:rotate(45deg);background:#d8a64a}
+.v30-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+.v30-foot .ptag{margin-top:0;color:#f5d38e;background:rgba(216,166,74,.12);border-color:rgba(216,166,74,.3)}
+@media(max-width:980px){.v30-grid{grid-template-columns:minmax(0,1fr)}.v30-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .v30-road{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(250px,78%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+  .v30-road::-webkit-scrollbar{display:none}.v30-ph{scroll-snap-align:start}}
+@media(max-width:560px){.mtxt{font-size:19px}.msub{font-size:14px}.vx{font-size:15px}.v30-kpi{padding:16px 14px}.v30-count b{font-size:15px}.v30-card{padding:16px 12px 12px;border-radius:22px}}
+@media(prefers-reduced-motion:reduce){.vb,.vline,.vlab{transition:none}.mpulse,.mlink.on,.mexp.on,.v30-gl{animation:none}.v30-ph.act .pp{animation:none;transform:scaleX(1)}}
+
+/* === V12 · MARKET STUDY LAYER (2027–2030) === */
+.ms-block{margin-top:clamp(46px,6vw,76px)}
+.ms-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:20px}
+.ms-head .ms-n{font-size:13px;font-weight:800;color:#f5d38e;letter-spacing:.02em}
+.ms-head h3{margin:4px 0 0;font-size:clamp(22px,2.7vw,32px);font-weight:800;color:#fff;line-height:1.25}
+.ms-head p{margin:8px 0 0;font-size:15px;color:rgba(255,244,214,.72);max-width:60ch;line-height:1.75}
+.ms-card{border-radius:26px;background:rgba(255,255,255,.035);border:1px solid rgba(245,211,142,.16);box-shadow:0 30px 70px -36px rgba(0,0,0,.9)}
+/* thesis strip */
+.ms-thesis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.ms-th{position:relative;padding:22px 22px 20px;border-radius:22px;background:linear-gradient(165deg,rgba(255,255,255,.055),rgba(255,255,255,.012));border:1px solid rgba(245,211,142,.18);overflow:hidden}
+.ms-th::before{content:attr(data-n);position:absolute;inset-inline-end:16px;top:6px;font-size:64px;font-weight:800;color:rgba(245,211,142,.08);line-height:1}
+.ms-th b{display:block;font-size:17px;color:#ffe8b3;margin-bottom:6px}
+.ms-th p{margin:0;font-size:14px;line-height:1.75;color:rgba(255,244,214,.78)}
+/* opportunity rings */
+.ms-opp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:18px;align-items:stretch}
+.ms-rings{padding:14px;display:grid;place-items:center;min-height:360px;position:relative}
+.ms-rings svg{width:100%;max-width:440px;height:auto;overflow:visible}
+.ring{transition:opacity .5s,stroke-width .5s;cursor:pointer}
+.ms-opp[data-hi="0"] .ring:not([data-l="0"]),.ms-opp[data-hi="1"] .ring:not([data-l="1"]),.ms-opp[data-hi="2"] .ring:not([data-l="2"]){opacity:.35}
+.rgrow{transform-box:fill-box;transform-origin:center;transform:scale(.2);opacity:0;transition:transform 1.4s cubic-bezier(.22,1,.36,1),opacity 1s}
+.ms-opp.on .rgrow{transform:scale(1);opacity:1}
+.ms-lv{display:grid;gap:12px}
+.ms-l{all:unset;box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;padding:18px 20px;border-radius:20px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);cursor:pointer;transition:background .35s,border-color .35s,transform .35s}
+.ms-l:hover,.ms-l.act{background:rgba(232,191,106,.1);border-color:rgba(245,211,142,.45);transform:translateX(-4px)}
+.ms-l:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.ms-l i{width:14px;height:14px;border-radius:50%;box-shadow:0 0 0 5px rgba(255,255,255,.04)}
+.ms-l small{display:block;font-size:12.5px;font-weight:700;color:#f5d38e}
+.ms-l b{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:800;color:#fff;line-height:1.2;margin:2px 0}
+.ms-l b em{font-style:normal;font-size:.5em;color:var(--gold-hi);margin-inline-start:4px}
+.ms-l div>span{display:block;font-size:13.5px;color:rgba(255,244,214,.72);line-height:1.6}
+.ms-share{margin-top:4px;padding:16px 20px;border-radius:20px;background:linear-gradient(100deg,rgba(232,191,106,.22),rgba(90,30,20,.1));border:1px solid rgba(245,211,142,.5);font-size:15px;line-height:1.7;color:#fff4da}
+.ms-share b{font-size:22px;color:#ffe8b3}
+/* demand drivers */
+.ms-drv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ms-d{position:relative;padding:22px 20px 20px;border-radius:22px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);overflow:hidden;transition:border-color .4s,transform .5s cubic-bezier(.22,1,.36,1),opacity .8s var(--d,0ms)}
+.ms-d:hover{border-color:rgba(245,211,142,.4);transform:translateY(-4px)}
+.ms-d::after{content:"";position:absolute;inset:auto -40px -70px auto;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,var(--c,rgba(245,211,142,.16)),transparent 70%);pointer-events:none}
+.ms-d svg.ic{width:34px;height:34px;display:block;margin-bottom:12px}
+.ms-d .big{display:flex;align-items:baseline;gap:6px;font-size:clamp(30px,3.4vw,42px);font-weight:800;color:#fff;line-height:1.1;white-space:nowrap}
+.ms-d .big em{font-style:normal;font-size:.42em;color:var(--gold-hi);font-weight:700}
+.ms-d h4{margin:8px 0 6px;font-size:15.5px;font-weight:700;color:#ffe8b3}
+.ms-d p{margin:0;font-size:13.5px;line-height:1.7;color:rgba(255,244,214,.74)}
+.ms-d .tag{display:inline-block;margin-top:12px;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(245,211,142,.1);border:1px solid rgba(245,211,142,.28);color:#f5d38e}
+/* cities */
+.ms-cities{padding:22px 22px 16px}
+.ms-city{display:grid;grid-template-columns:minmax(110px,150px) minmax(0,1fr) minmax(120px,200px);gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.ms-city:last-child{border-bottom:0}
+.ms-city .cn b{display:block;font-size:17px;color:#fff}.ms-city .cn small{font-size:12px;color:var(--dmute)}
+.ms-bar{position:relative;height:16px;border-radius:999px;background:rgba(255,255,255,.05);overflow:visible}
+.ms-bar i{position:absolute;inset-block:0;inset-inline-start:0;border-radius:999px;width:0;transition:width 1.4s cubic-bezier(.22,1,.36,1) var(--d,0ms)}
+.ms-bar i.now{background:linear-gradient(90deg,#c99a3e,#ffe8b3)}
+.ms-bar i.fut{background:repeating-linear-gradient(135deg,rgba(245,211,142,.35) 0 6px,rgba(245,211,142,.12) 6px 12px);border:1px dashed rgba(245,211,142,.5)}
+.ms-bar span{position:absolute;top:-22px;font-size:12.5px;font-weight:800;color:#ffe8b3;white-space:nowrap;opacity:0;transition:opacity .6s calc(var(--d,0ms) + .9s)}
+.ms-cities.on .ms-bar span{opacity:1}
+.ms-city .cp{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.ms-city .cp span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:#fff3d6}
+.ms-city .cp span.g{background:rgba(245,211,142,.14);border-color:rgba(245,211,142,.4);color:#ffe8b3}
+.ms-leg{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:var(--dmute)}
+.ms-leg i{display:inline-block;width:22px;height:9px;border-radius:9px;margin-inline-end:6px;vertical-align:middle}
+/* revenue engines */
+.ms-mix{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:16px}
+.ms-mixc{padding:18px 18px 12px}
+.ms-mixc svg{width:100%;height:auto;display:block;overflow:visible}
+.mseg{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform 1s cubic-bezier(.22,1,.36,1),opacity .4s;cursor:pointer}
+.ms-mix.on .mseg{transform:scaleY(1)}
+.ms-mix[data-e] .mseg{opacity:.18}
+.ms-mix[data-e="0"] .mseg[data-e="0"],.ms-mix[data-e="1"] .mseg[data-e="1"],.ms-mix[data-e="2"] .mseg[data-e="2"],.ms-mix[data-e="3"] .mseg[data-e="3"],.ms-mix[data-e="4"] .mseg[data-e="4"]{opacity:1}
+.mcol{cursor:pointer}
+.mcol.act .mframe{stroke:#ffe8b3;stroke-width:1.5}
+.ms-eng{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.ms-eng button{font:inherit;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:#fff3d6;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.ms-eng button i{width:10px;height:10px;border-radius:3px}
+.ms-eng button[aria-pressed="true"]{border-color:rgba(245,211,142,.6);background:rgba(245,211,142,.14)}
+.ms-brk{padding:20px}
+.ms-brk h4{margin:0;font-size:15px;color:var(--dmute);font-weight:700}
+.ms-brk .tot{font-size:clamp(34px,3.6vw,46px);font-weight:800;color:#fff;line-height:1.15;margin:4px 0 14px}
+.ms-brk .tot em{font-style:normal;font-size:.42em;color:var(--gold-hi)}
+.ms-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;margin-bottom:12px}
+.ms-row small{font-size:13px;color:#fff3d6;font-weight:700;display:flex;align-items:center;gap:8px}
+.ms-row small i{width:10px;height:10px;border-radius:3px}
+.ms-row b{font-size:14px;color:#ffe8b3}
+.ms-row .tr{grid-column:1/-1;height:7px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden}
+.ms-row .tr u{display:block;height:100%;border-radius:7px;width:0;transition:width .9s cubic-bezier(.22,1,.36,1)}
+.ms-brk p{margin:10px 0 0;font-size:13px;line-height:1.7;color:rgba(255,244,214,.7)}
+/* GCC export */
+.ms-gcc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center}
+.ms-gccc{padding:22px}
+.gbar{display:grid;grid-template-columns:90px minmax(0,1fr) 52px;gap:12px;align-items:center;margin:10px 0;font-size:14px;color:#fff3d6;font-weight:700}
+.gbar .t{height:14px;border-radius:14px;background:rgba(255,255,255,.05);overflow:hidden}
+.gbar .t u{display:block;height:100%;width:0;border-radius:14px;transition:width 1.3s cubic-bezier(.22,1,.36,1) var(--d,0ms)}
+.gbar b{text-align:end;color:#ffe8b3}
+.ms-gcc .big{font-size:clamp(26px,3vw,38px);font-weight:800;color:#fff;line-height:1.3;margin:0 0 10px}
+.ms-gcc .big span{color:#ffe8b3}
+.ms-gcc p{margin:0 0 10px;font-size:15px;line-height:1.8;color:rgba(255,244,214,.78)}
+/* enablers */
+.ms-en{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ms-e{padding:20px;border-radius:22px;background:linear-gradient(165deg,rgba(255,255,255,.045),rgba(255,255,255,.01));border:1px solid rgba(245,211,142,.14)}
+.ms-e b{display:flex;align-items:center;gap:10px;font-size:16px;color:#fff}
+.ms-e b i{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:rgba(245,211,142,.14);border:1px solid rgba(245,211,142,.35);color:#ffe8b3;font-style:normal;font-size:14px}
+.ms-e p{margin:10px 0 0;font-size:13.5px;line-height:1.75;color:rgba(255,244,214,.74)}
+.ms-e .proof{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:800;color:#f5d38e}
+.ms-src{margin-top:26px;font-size:12.5px;color:var(--dmute)}
+.ms-src summary{cursor:pointer;font-weight:700;color:#d9c9a8;list-style:none;display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.1)}
+.ms-src summary::-webkit-details-marker{display:none}
+.ms-src p{margin:10px 0 0;line-height:1.9;max-width:90ch}
+@media(max-width:980px){.ms-opp,.ms-mix,.ms-gcc{grid-template-columns:minmax(0,1fr)}.ms-drv,.ms-en{grid-template-columns:repeat(2,minmax(0,1fr))}.ms-thesis{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ms-drv,.ms-en{grid-template-columns:minmax(0,1fr)}
+  .ms-city{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px 12px}.ms-city .cp{grid-column:1/-1;justify-content:flex-start}
+  .ms-rings{min-height:0}.ms-l{padding:14px 16px}.gbar{grid-template-columns:72px minmax(0,1fr) 44px}}
+@media(prefers-reduced-motion:reduce){.rgrow,.mseg,.ms-bar i,.gbar .t u,.ms-row .tr u{transition:none}}
+
+/* === V13 · ADVANCED STUDY: COVER, CHAPTER NAV, GANTT, SCENARIOS, MODEL, POLISH === */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+#v2030{isolation:isolate;overflow:clip}
+.ms-dust{position:absolute;inset:0 0 auto 0;height:min(1100px,130vh);width:100%;pointer-events:none;z-index:-1;opacity:.9;
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+#v2030::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.05;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* cover */
+.ms-cover{position:relative;padding:clamp(28px,4vw,48px);border-radius:34px;overflow:hidden;
+  background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.012) 45%),radial-gradient(ellipse 80% 90% at 85% 0%,rgba(232,191,106,.2),transparent 60%);
+  border:1px solid rgba(245,211,142,.22);box-shadow:0 50px 120px -50px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.08)}
+.ms-cover::before{content:"";position:absolute;inset-inline-start:-8%;top:-30%;width:58%;height:160%;background:conic-gradient(from 200deg,transparent,rgba(245,211,142,.12),transparent 40%);filter:blur(30px);animation:coverSweep 14s linear infinite;pointer-events:none}
+@keyframes coverSweep{to{transform:rotate(360deg)}}
+.ms-cover .ed{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.ms-cover .ed span{font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.25);border:1px solid rgba(245,211,142,.25);color:#f5d38e}
+.ms-cover .kick{margin-bottom:10px}
+.ms-cover h2{margin-top:0}
+.ms-cover .lead{margin-bottom:0;max-width:min(62ch,calc(100% - 150px))}
+@media(max-width:760px){.ms-cover .lead{max-width:none}}
+.ms-cover .seal{position:absolute;inset-inline-end:clamp(18px,4vw,44px);bottom:clamp(18px,3vw,36px);width:clamp(88px,11vw,128px);aspect-ratio:1;opacity:.9;pointer-events:none}
+.ms-cover .seal text{font-family:inherit}
+.ms-cover .seal .rot{transform-box:view-box;transform-origin:60px 60px;animation:coverSweep 40s linear infinite}
+@media(max-width:760px){.ms-cover .seal{position:relative;inset:auto;margin-top:18px}}
+/* sticky chapter nav */
+.ms-nav{position:sticky;top:66px;z-index:30;margin:22px 0 0;padding:8px;border-radius:999px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;
+  background:rgba(14,9,10,.72);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(245,211,142,.18);box-shadow:0 16px 40px -20px rgba(0,0,0,.9)}
+.ms-nav::-webkit-scrollbar{display:none}
+.ms-nav a{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#d9c9a8;text-decoration:none;padding:8px 13px;border-radius:999px;white-space:nowrap;transition:background .3s,color .3s}
+.ms-nav a b{color:#f5d38e;font-weight:800}
+.ms-nav a:hover{background:rgba(255,255,255,.06);color:#fff}
+.ms-nav a.on{background:linear-gradient(100deg,#f5d38e,#c99a3e);color:#1a1008}.ms-nav a.on b{color:#1a1008}
+.ms-navp{position:absolute;inset-inline:22px;bottom:2px;height:2px;border-radius:2px;background:rgba(255,255,255,.05);overflow:hidden;pointer-events:none}
+.ms-navp i{display:block;height:100%;width:0;background:linear-gradient(90deg,#c99a3e,#ffe8b3);transition:width .2s linear;margin-inline-start:0}
+body.present .ms-nav{display:none}
+/* outline chapter numerals */
+.ms-head{position:relative}
+.ms-head .ms-big{position:absolute;inset-inline-end:0;top:-26px;font-size:clamp(70px,10vw,140px);font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(245,211,142,.2);pointer-events:none;letter-spacing:-.02em}
+/* animated gold border */
+.ms-glow{position:relative;isolation:isolate}
+.ms-glow::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:conic-gradient(from var(--ang),transparent 0 70%,#ffe8b3 80%,#c99a3e 88%,transparent 96%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:angSpin 5s linear infinite;pointer-events:none;z-index:1}
+@keyframes angSpin{to{--ang:360deg}}
+/* Gantt */
+.ms-gantt{padding:20px 20px 16px;overflow-x:auto}
+.gt{min-width:760px;display:grid;grid-template-columns:170px repeat(16,minmax(0,1fr));row-gap:8px;position:relative}
+.gt .yh{grid-row:1;font-size:13px;font-weight:800;color:#f5d38e;text-align:center;padding:4px 0;border-bottom:1px solid rgba(245,211,142,.2)}
+.gt .qh{grid-row:2;font-size:10.5px;color:var(--dmute);text-align:center;padding-bottom:4px}
+.gt .rl{grid-column:1;font-size:13.5px;font-weight:700;color:#fff3d6;display:flex;align-items:center;gap:8px;padding-inline-end:10px;min-height:34px}
+.gt .rl i{width:8px;height:8px;border-radius:2px;transform:rotate(45deg);flex:none}
+.gt .bar{position:relative;height:22px;align-self:center;border-radius:8px;transform:scaleX(0);transform-origin:right;transition:transform 1.1s cubic-bezier(.22,1,.36,1) var(--d,0ms)}
+.ms-gantt.on .bar{transform:scaleX(1)}
+.gt .bar.b{background:repeating-linear-gradient(135deg,rgba(245,211,142,.42) 0 6px,rgba(245,211,142,.14) 6px 12px);border:1px dashed rgba(245,211,142,.55)}
+.gt .bar.l{background:linear-gradient(90deg,#c99a3e,#ffe8b3);box-shadow:0 0 18px -4px rgba(245,211,142,.6)}
+.gt .bar.t{background:linear-gradient(90deg,#2f6f68,#8ac6be)}
+.gt .bar.x{background:linear-gradient(90deg,#3f5f8f,#a9c8f0)}
+.gt .bar span{position:absolute;inset-block:0;inset-inline-start:8px;display:flex;align-items:center;font-size:11px;font-weight:800;color:#1a1008;white-space:nowrap}
+.gt .bar.b span{color:#ffe8b3}.gt .bar.t span,.gt .bar.x span{color:#06100e}
+.gt .gms{position:relative;align-self:center;justify-self:center;width:12px;height:12px;transform:rotate(45deg) scale(0);background:#fff3d6;box-shadow:0 0 12px #ffe8b3;transition:transform .5s cubic-bezier(.34,1.56,.64,1) var(--d,0ms)}
+.ms-gantt.on .gms{transform:rotate(45deg) scale(1)}
+.gt .gl{grid-row:1/span 12;border-inline-start:1px solid rgba(255,255,255,.05);pointer-events:none}
+.gt .gl.yr{border-inline-start-color:rgba(245,211,142,.18)}
+.gt-leg{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--dmute)}
+.gt-leg i{display:inline-block;width:22px;height:10px;border-radius:4px;margin-inline-end:6px;vertical-align:middle}
+/* scenarios */
+.ms-scn{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:16px}
+.ms-scc{padding:18px 18px 12px}
+.ms-scc svg{width:100%;height:auto;display:block;overflow:visible}
+.scl{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2s cubic-bezier(.22,1,.36,1),opacity .4s,stroke-width .4s}
+.ms-scn.on .scl{stroke-dashoffset:0}
+.sca{opacity:0;transition:opacity .6s}
+.ms-scn[data-s="0"] .sca[data-s="0"],.ms-scn[data-s="1"] .sca[data-s="1"],.ms-scn[data-s="2"] .sca[data-s="2"]{opacity:1}
+.ms-scn[data-s] .scl{opacity:.35}
+.ms-scn[data-s="0"] .scl[data-s="0"],.ms-scn[data-s="1"] .scl[data-s="1"],.ms-scn[data-s="2"] .scl[data-s="2"]{opacity:1;stroke-width:3.5}
+.scd{transition:opacity .4s}
+.ms-scn[data-s] .scd{opacity:.3}
+.ms-scn[data-s="0"] .scd[data-s="0"],.ms-scn[data-s="1"] .scd[data-s="1"],.ms-scn[data-s="2"] .scd[data-s="2"]{opacity:1}
+.ms-tabs{display:flex;gap:6px;padding:5px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);width:max-content;max-width:100%}
+.ms-tabs button{font:inherit;font-size:13px;font-weight:700;padding:8px 16px;border-radius:999px;border:0;background:transparent;color:#d9c9a8;cursor:pointer;transition:background .3s,color .3s}
+.ms-tabs button[aria-pressed="true"]{background:linear-gradient(100deg,#f5d38e,#c99a3e);color:#1a1008}
+.ms-scd{padding:20px;display:flex;flex-direction:column;gap:12px}
+.ms-scd h4{margin:0;font-size:14px;color:var(--dmute)}
+.ms-scd .v{font-size:clamp(36px,4vw,52px);font-weight:800;color:#fff;line-height:1.1}
+.ms-scd .v em{font-style:normal;font-size:.36em;color:var(--gold-hi)}
+.ms-scd ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.ms-scd li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;color:rgba(255,244,214,.8);padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.035)}
+.ms-scd li b{color:#ffe8b3}
+.ms-scd p{margin:0;font-size:13.5px;line-height:1.7;color:rgba(255,244,214,.72)}
+/* interactive model */
+.ms-model{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px;margin-top:16px}
+.ms-inp{padding:20px 22px}
+.ms-inp h4{margin:0 0 4px;font-size:16px;color:#fff}
+.ms-inp>p{margin:0 0 14px;font-size:13px;color:var(--dmute)}
+.mi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.mi:last-of-type{border-bottom:0}
+.mi label{font-size:13.5px;font-weight:700;color:#fff3d6;display:flex;align-items:center;gap:8px}
+.mi label i{width:9px;height:9px;border-radius:3px}
+.mi output{font-size:14px;font-weight:800;color:#ffe8b3;min-width:6.5em;text-align:end}
+.mi input[type=range]{grid-column:1/-1;width:100%;accent-color:#e3b55c;height:22px;margin:0}
+.ms-out{padding:22px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.ms-out svg{width:min(300px,100%);height:auto;overflow:visible}
+.gArc{transition:stroke-dashoffset .6s cubic-bezier(.22,1,.36,1),stroke .4s}
+.ms-out .verdict{font-size:14.5px;font-weight:700;color:#ffe8b3;min-height:1.6em}
+.ms-out .verdict.ok{color:#9be3c4}
+.ms-out .derived{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;margin-top:6px}
+.ms-out .derived div{padding:10px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+.ms-out .derived small{display:block;font-size:11.5px;color:var(--dmute)}
+.ms-out .derived b{font-size:16px;color:#fff}
+.ms-reset{font:inherit;font-size:12.5px;font-weight:700;color:#f5d38e;background:none;border:1px solid rgba(245,211,142,.35);border-radius:999px;padding:6px 14px;cursor:pointer;margin-top:6px}
+@media(max-width:980px){.ms-scn,.ms-model{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ms-nav{top:58px;border-radius:18px}.ms-head .ms-big{font-size:64px;top:-14px}.ms-tabs button{padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){.ms-cover::before,.ms-glow::before,.ms-cover .seal .rot{animation:none}.scl{transition:none;stroke-dashoffset:0}.gt .bar{transition:none;transform:none}.gt .gms{transform:rotate(45deg)}}
+
 </style>
 </head>
 <body>
@@ -802,6 +1109,7 @@ body.present .lbox{height:clamp(18px,4.2vh,40px)}
     <a href="#numbers">الأرقام</a>
     <a href="#v2027">2027</a>
     <a href="#plan">الخطة</a>
+    <a href="#v2030">2030</a>
     <a href="#brand">العلامة</a>
   </div>
   <div class="nav-acts">
@@ -933,7 +1241,7 @@ body.present .lbox{height:clamp(18px,4.2vh,40px)}
   <a class="scroll-cue" href="#snap" aria-label="انزل للأسفل"><i></i></a>
 </header>
 <div class="hero-ticker" aria-label="شريط أبرز الأرقام المعتمدة">
-    <div class="ticker-track"><span class="tk-item"><i>✦</i> الإجمالي التراكمي <b class="num">12,157,955.4 ريال</b></span><span class="tk-item"><i>✦</i> الفترة المعتمدة <b>41 شهرًا متواصلة</b></span><span class="tk-item"><i>✦</i> أقوى سنة كاملة <b>2024 · <span class="num">4.39</span> مليون</b></span><span class="tk-item"><i>✦</i> الذروة التاريخية <b>مارس 2024 · <span class="num">693.1</span> ألف</b></span><span class="tk-item"><i>✦</i> نمو المعرض 2026 <b class="num">+19.9%</b> (حصة <b class="num">58.3%</b>)</span><span class="tk-item"><i>✦</i> أعلى شهر في 2026 <b>فبراير · <span class="num">460.1</span> ألف</b></span><span class="tk-item"><i>✦</i> مايو 2026 مع موسم الأضاحي <b><span class="num">443.5</span> ألف</b></span><span class="tk-item"><i>✦</i> تصور 2027 (×5) <b class="num">14.24 مليون ريال</b></span><span class="tk-item"><i>✦</i> الإجمالي التراكمي <b class="num">12,157,955.4 ريال</b></span><span class="tk-item"><i>✦</i> الفترة المعتمدة <b>41 شهرًا متواصلة</b></span><span class="tk-item"><i>✦</i> أقوى سنة كاملة <b>2024 · <span class="num">4.39</span> مليون</b></span><span class="tk-item"><i>✦</i> الذروة التاريخية <b>مارس 2024 · <span class="num">693.1</span> ألف</b></span><span class="tk-item"><i>✦</i> نمو المعرض 2026 <b class="num">+19.9%</b> (حصة <b class="num">58.3%</b>)</span><span class="tk-item"><i>✦</i> أعلى شهر في 2026 <b>فبراير · <span class="num">460.1</span> ألف</b></span><span class="tk-item"><i>✦</i> مايو 2026 مع موسم الأضاحي <b><span class="num">443.5</span> ألف</b></span><span class="tk-item"><i>✦</i> تصور 2027 (×5) <b class="num">14.24 مليون ريال</b></span></div>
+    <div class="ticker-track"><span class="tk-item"><i>✦</i> الإجمالي التراكمي <b class="num">12,157,955.4 ريال</b></span><span class="tk-item"><i>✦</i> الفترة المعتمدة <b>41 شهرًا متواصلة</b></span><span class="tk-item"><i>✦</i> أقوى سنة كاملة <b>2024 · <span class="num">4.39</span> مليون</b></span><span class="tk-item"><i>✦</i> الذروة التاريخية <b>مارس 2024 · <span class="num">693.1</span> ألف</b></span><span class="tk-item"><i>✦</i> نمو المعرض 2026 <b class="num">+19.9%</b> (حصة <b class="num">58.3%</b>)</span><span class="tk-item"><i>✦</i> أعلى شهر في 2026 <b>فبراير · <span class="num">460.1</span> ألف</b></span><span class="tk-item"><i>✦</i> مايو 2026 مع موسم الأضاحي <b><span class="num">443.5</span> ألف</b></span><span class="tk-item"><i>✦</i> مستهدف 2030 <b><span class="num">100+</span> مليون ريال</b></span><span class="tk-item"><i>✦</i> تصور 2027 (×5) <b class="num">14.24 مليون ريال</b></span><span class="tk-item"><i>✦</i> الإجمالي التراكمي <b class="num">12,157,955.4 ريال</b></span><span class="tk-item"><i>✦</i> الفترة المعتمدة <b>41 شهرًا متواصلة</b></span><span class="tk-item"><i>✦</i> أقوى سنة كاملة <b>2024 · <span class="num">4.39</span> مليون</b></span><span class="tk-item"><i>✦</i> الذروة التاريخية <b>مارس 2024 · <span class="num">693.1</span> ألف</b></span><span class="tk-item"><i>✦</i> نمو المعرض 2026 <b class="num">+19.9%</b> (حصة <b class="num">58.3%</b>)</span><span class="tk-item"><i>✦</i> أعلى شهر في 2026 <b>فبراير · <span class="num">460.1</span> ألف</b></span><span class="tk-item"><i>✦</i> مايو 2026 مع موسم الأضاحي <b><span class="num">443.5</span> ألف</b></span><span class="tk-item"><i>✦</i> مستهدف 2030 <b><span class="num">100+</span> مليون ريال</b></span><span class="tk-item"><i>✦</i> تصور 2027 (×5) <b class="num">14.24 مليون ريال</b></span></div>
   </div>
 
 <!-- EXECUTIVE SNAPSHOT -->
@@ -1316,7 +1624,275 @@ body.present .lbox{height:clamp(18px,4.2vh,40px)}
   </div>
 </section>
 
+<!-- VISION 2030: THE ROAD TO 100 MILLION -->
+<section id="v2030" aria-label="دراسة السوق والخطة الاستراتيجية حتى 2030">
+  <canvas class="ms-dust" id="msDust" aria-hidden="true"></canvas>
+  <div class="wrap">
+   <div class="ms-cover in-v">
+    <div class="ed"><span>دراسة سوقية</span><span>إصدار ديسمبر 2026</span><span>9 فصول</span><span>أفق 2027 – 2030</span></div>
+    <p class="kick dark-gold">دراسة السوق والخطة الاستراتيجية · أغنام الوادي</p>
+    <h2 class="h">الطريق إلى <span class="v30-gl">100 مليون</span> ريال.</h2>
+    <p class="lead dm">أربع مراحل متتابعة: نغطي المنطقة الغربية كاملة، ثم ننطلق إلى الرياض، ثم ندخل التصنيع وعقود التوريد الكبرى، ثم نصدّر خارج المملكة. نمو سنوي متصاعد حتى مبيعات سنوية تتجاوز 100 مليون ريال في 2030.</p>
+    <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+      
+      <circle cx="60" cy="60" r="56" fill="rgba(10,6,6,.4)" stroke="rgba(245,211,142,.45)"/>
+      <circle cx="60" cy="60" r="36" fill="none" stroke="rgba(245,211,142,.3)"/>
+      <g class="rot"><circle cx="60" cy="60" r="46" fill="none" stroke="#f5d38e" stroke-width="3" stroke-dasharray="1.5 7.2" stroke-linecap="round"/><circle cx="60" cy="14" r="3.5" fill="#ffe8b3"/></g>
+      <text x="60" y="58" text-anchor="middle" font-size="20" font-weight="800" fill="#fff" direction="ltr">100+</text>
+      <text x="60" y="74" text-anchor="middle" font-size="10" font-weight="700" fill="#ffe8b3">مليون ريال</text>
+    </svg>
+   </div>
+   <nav class="ms-nav" id="msNav" aria-label="فصول الدراسة"></nav>
 
+    <div class="ms-thesis">
+      <div class="ms-th in-v" data-n="01"><b>سوق ضخم ينمو كل عام</b><p>سوق اللحوم الحمراء في المملكة يتجه إلى نحو 32 مليار ريال في 2030، مدفوعًا بنمو السكان وتزايد أعداد ضيوف الرحمن.</p></div>
+      <div class="ms-th in-v" data-n="02" style="--d:90ms"><b>فجوة إمداد = فرصة تصنيع</b><p>قرابة 38% من استهلاك اللحوم الحمراء يأتي من الاستيراد؛ مصانعنا في عسفان والرياض تتجه مباشرة إلى هذه المساحة.</p></div>
+      <div class="ms-th in-v" data-n="03" style="--d:180ms"><b>علامة أثبتت قدرتها</b><p>12.16 مليون ريال في 41 شهرًا، ونمو المعرض 19.9% في 2026، ومتجر إلكتروني يحقق 45.6% من المبيعات.</p></div>
+    </div>
+
+    <div class="ms-block">
+      <div class="ms-head in-v">
+        <div><span class="ms-n">01 · حجم الفرصة</span><h3>100 مليون ريال لا تتجاوز نصف بالمئة من السوق المستهدف.</h3>
+        <p>من سوق المملكة كله، إلى المنطقتين اللتين نتوسع فيهما، إلى الحصة التي نستهدفها في 2030. اضغط على أي مستوى.</p></div>
+      </div>
+      <div class="ms-opp" id="msOpp">
+        <div class="ms-card ms-rings in-v">
+          <svg viewBox="0 0 440 380" role="img" aria-label="ثلاث دوائر: السوق الكلي 31.8 مليار، السوق المستهدف 18.8 مليار، حصتنا 100 مليون ريال">
+            <defs>
+              <radialGradient id="rgT" cx="50%" cy="45%"><stop offset="0" stop-color="rgba(224,65,63,.06)"/><stop offset="1" stop-color="rgba(224,65,63,.28)"/></radialGradient>
+              <radialGradient id="rgS" cx="50%" cy="45%"><stop offset="0" stop-color="rgba(216,166,74,.10)"/><stop offset="1" stop-color="rgba(216,166,74,.38)"/></radialGradient>
+              <radialGradient id="rgO"><stop offset="0" stop-color="#fff6dc"/><stop offset=".5" stop-color="#f0c060"/><stop offset="1" stop-color="rgba(240,192,96,0)"/></radialGradient>
+            </defs>
+            <g class="ring" data-l="0"><circle class="rgrow" cx="220" cy="196" r="170" fill="url(#rgT)" stroke="rgba(255,138,106,.55)" stroke-width="1.5"/></g>
+            <g class="ring" data-l="1"><circle class="rgrow" cx="220" cy="236" r="118" fill="url(#rgS)" stroke="rgba(245,211,142,.7)" stroke-width="1.5" style="transition-delay:.25s"/></g>
+            <g class="ring" data-l="2"><circle class="rgrow" cx="220" cy="300" r="34" fill="url(#rgO)" style="transition-delay:.55s"/><circle cx="220" cy="300" r="7" fill="#fff3d6"/>
+              <circle class="mpulse" cx="220" cy="300" r="12" fill="none" stroke="#ffe8b3" stroke-width="1.5"/></g>
+            <text x="220" y="62" text-anchor="middle" class="mtxt" style="font-size:15px">سوق المملكة · 31.8 مليار</text>
+            <text x="220" y="152" text-anchor="middle" class="mtxt" style="font-size:15px">الغربية + الرياض · 18.8 مليار</text>
+            <text x="220" y="258" text-anchor="middle" class="mtxt" style="font-size:14px;fill:#ffe8b3">أغنام الوادي 2030</text>
+            <text x="220" y="372" text-anchor="middle" class="msub">رسم توضيحي غير مطابق للمقياس</text>
+          </svg>
+        </div>
+        <div class="ms-lv">
+          <button class="ms-l in-v" type="button" data-l="0"><i style="background:#ff8a6a"></i><div><small>السوق الكلي · المملكة</small><b class="num">31.8<em>مليار ريال</em></b><span>حجم سوق اللحوم الحمراء المتوقع في 2030، صعودًا من نحو 23.3 مليار في 2024 بنمو سنوي 5.4%.</span></div></button>
+          <button class="ms-l in-v" type="button" data-l="1" style="--d:90ms"><i style="background:#f0c060"></i><div><small>السوق المستهدف · الغربية + الرياض</small><b class="num">18.8<em>مليار ريال</em></b><span>مناطق الرياض ومكة المكرمة والمدينة المنورة تضم 19 مليون نسمة، أي 59% من سكان المملكة.</span></div></button>
+          <button class="ms-l in-v" type="button" data-l="2" style="--d:180ms"><i style="background:#fff3d6;box-shadow:0 0 14px #ffe8b3"></i><div><small>حصتنا المستهدفة · 2030</small><b><span class="num" dir="ltr">100+</span><em>مليون ريال</em></b><span>قبل التصدير، وهي حصة صغيرة جدًا من سوق كبير وآخذ في النمو.</span></div></button>
+          <div class="ms-share ms-glow in-v" style="--d:260ms"><b class="num">0.5%</b> من السوق المستهدف تكفي للوصول إلى 100 مليون ريال، و<b class="num">0.3%</b> فقط من سوق المملكة.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ms-block">
+      <div class="ms-head in-v">
+        <div><span class="ms-n">02 · محركات الطلب</span><h3>ستة محركات تدفع الطلب حتى 2030.</h3>
+        <p>أرقام رسمية وتقديرات سوقية تشرح لماذا نتوسع الآن، ولماذا في الغربية والرياض تحديدًا.</p></div>
+      </div>
+      <div class="ms-drv" id="msDrv">
+        <div class="ms-d in-v" style="--c:rgba(224,65,63,.22)"><svg class="ic" viewBox="0 0 34 34" fill="none" stroke="#ffb59f" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="11" r="4.5"/><circle cx="23" cy="13" r="3.5"/><path d="M4 28c1-5 4-8 8-8s7 3 8 8M19 27c.6-3.4 2.4-5.6 5-5.6 2.4 0 4 1.8 5 5"/></svg>
+          <div class="big"><span class="num" data-cu="35.3" data-dp="1">35.3</span><em>مليون نسمة</em></div><h4>سكان يستهلكون أكثر</h4><p>سكان المملكة في منتصف 2024، ونصيب الفرد من اللحوم الحمراء 13.2 كجم سنويًا، ارتفاعًا من 10.8 كجم في 2023.</p><span class="tag">طلب أساسي متنامٍ</span></div>
+        <div class="ms-d in-v" style="--d:80ms;--c:rgba(69,168,156,.22)"><svg class="ic" viewBox="0 0 34 34" fill="none" stroke="#8fd3c8" stroke-width="2" stroke-linecap="round"><path d="M5 27h24M8 27V14l6 4v-4l6 4v-4l6 4v9"/><path d="M12 9c0-2 1.5-3 3-3s3 1 3 3"/></svg>
+          <div class="big"><span class="num" data-cu="38" data-dp="0">38</span><em>% فجوة إمداد</em></div><h4>مساحة واسعة للتصنيع المحلي</h4><p>الاكتفاء الذاتي من اللحوم الحمراء 62% في 2024، والباقي يُستورد، وهي المساحة التي يستهدفها مصنعا عسفان والرياض.</p><span class="tag">ركيزة التوسع الصناعي</span></div>
+        <div class="ms-d in-v" style="--d:160ms;--c:rgba(245,211,142,.22)"><svg class="ic" viewBox="0 0 34 34" fill="none" stroke="#ffe8b3" stroke-width="2" stroke-linejoin="round"><path d="M9 28V12l8-6 8 6v16z"/><path d="M14 28v-7h6v7M5 28h24"/></svg>
+          <div class="big"><span class="num" data-cu="19.5" data-dp="1">19.5</span><em>مليون زائر</em></div><h4>ضيوف الرحمن في تصاعد</h4><p>حاج ومعتمر من الخارج في 2025، والمستهدف 30 مليون معتمر سنويًا بحلول 2030، وكلهم في مكة والمدينة حيث نتوسع.</p><span class="tag">طلب الغربية · 2027</span></div>
+        <div class="ms-d in-v" style="--d:80ms;--c:rgba(196,139,242,.2)"><svg class="ic" viewBox="0 0 34 34" fill="none" stroke="#e0c3ff" stroke-width="2" stroke-linecap="round"><path d="M6 20c0-5 4-9 11-9s11 4 11 9-4 6-11 6-11-1-11-6z"/><path d="M11 11c-1-2-1-4 1-5M23 11c1-2 1-4-1-5M10 26v3M24 26v3"/></svg>
+          <div class="big"><span class="num" data-cu="820" data-dp="0">820</span><em>ألف أضحية</em></div><h4>موسم أضاحي ضخم كل عام</h4><p>نُفّذت في موسم حج 1446 عبر المشروع الوطني للهدي والأضاحي، وقد حققنا في أول موسم لنا 282 ألف ريال.</p><span class="tag">إيراد موسمي متكرر</span></div>
+        <div class="ms-d in-v" style="--d:160ms;--c:rgba(216,166,74,.22)"><svg class="ic" viewBox="0 0 34 34" fill="none" stroke="#f0c987" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="4" width="14" height="26" rx="3"/><path d="M15 25h4M14 12l3 3 4-5"/></svg>
+          <div class="big"><span class="num" data-cu="3" data-dp="0" data-pre="×">×3</span><em>توصيل البقالة</em></div><h4>الشراء الإلكتروني يتضاعف</h4><p>سوق توصيل البقالة إلكترونيًا يتجه من 6.2 إلى 18.7 مليار ريال بين 2024 و2030، بنمو سنوي يقارب 20%.</p><span class="tag">رافعة المتجر الإلكتروني</span></div>
+        <div class="ms-d in-v" style="--d:240ms;--c:rgba(122,167,224,.22)"><svg class="ic" viewBox="0 0 34 34" fill="none" stroke="#a9c8f0" stroke-width="2" stroke-linecap="round"><rect x="5" y="9" width="24" height="20" rx="2"/><path d="M17 13v8M13 17h8M12 9V5h10v4"/></svg>
+          <div class="big"><span class="num" data-cu="499" data-dp="0">499</span><em>مستشفى</em></div><h4>عملاء مؤسسيون بعقود طويلة</h4><p>منها 109 في منطقة الرياض و95 في منطقة مكة، إلى جانب سوق خدمات التموين الذي ينمو 8% سنويًا.</p><span class="tag">ركيزة عقود التوريد</span></div>
+      </div>
+    </div>
+
+    <div class="ms-block">
+      <div class="ms-head in-v">
+        <div><span class="ms-n">03 · المدن المستهدفة</span><h3>أربع مدن تضم 14.5 مليون نسمة.</h3>
+        <p>اخترنا المدن الأكبر سكانًا والأسرع نموًا، وحددنا لكل مدينة دورها في الخطة.</p></div>
+      </div>
+      <div class="ms-card ms-cities in-v" id="msCities">
+        <div class="ms-city"><div class="cn"><b>الرياض</b><small>العاصمة · 2028</small></div>
+          <div class="ms-bar"><i class="fut" data-w="100" style="--d:0ms"></i><i class="now" data-w="73" style="--d:0ms"></i><span data-x="73">7.0 م اليوم · 9.6 م في 2030</span></div>
+          <div class="cp"><span class="g">4 فروع</span><span class="g">مصنع الرياض</span><span>عقود مؤسسية</span></div></div>
+        <div class="ms-city"><div class="cn"><b>جدة</b><small>المقر · منذ البداية</small></div>
+          <div class="ms-bar"><i class="now" data-w="38.5" style="--d:120ms"></i><span data-x="38.5">3.7 م</span></div>
+          <div class="cp"><span class="g">المعرض الرئيسي</span><span class="g">فرع جديد</span><span class="g">مصنع عسفان</span></div></div>
+        <div class="ms-city"><div class="cn"><b>مكة المكرمة</b><small>2027</small></div>
+          <div class="ms-bar"><i class="now" data-w="25" style="--d:240ms"></i><span data-x="25">2.4 م + ملايين المعتمرين</span></div>
+          <div class="cp"><span class="g">فرع</span><span>الحج والعمرة</span><span>الهدي والأضاحي</span></div></div>
+        <div class="ms-city"><div class="cn"><b>المدينة المنورة</b><small>2027</small></div>
+          <div class="ms-bar"><i class="now" data-w="14.6" style="--d:360ms"></i><span data-x="14.6">1.4 م + الزوار</span></div>
+          <div class="cp"><span class="g">فرع</span><span>الزوار على مدار العام</span></div></div>
+        <div class="ms-leg"><span><i style="background:linear-gradient(90deg,#c99a3e,#ffe8b3)"></i>عدد السكان (تعداد 2022)</span><span><i style="background:repeating-linear-gradient(135deg,rgba(245,211,142,.45) 0 4px,rgba(245,211,142,.15) 4px 8px)"></i>النمو المتوقع للرياض حتى 2030</span></div>
+      </div>
+    </div>
+
+    <div class="ms-block" style="margin-top:clamp(46px,6vw,76px)">
+      <div class="ms-head in-v">
+        <div><span class="ms-n">04 · الخطة رقمًا ومكانًا</span><h3>من 2.85 مليون إلى 100 مليون ريال.</h3>
+        <p>شاهد كيف تكبر المبيعات وتتوسع الخريطة سنة بعد سنة.</p></div>
+      </div>
+
+    <div class="v30-kpis">
+      <div class="v30-kpi hero in-v"><small>مبيعات 2030 المستهدفة</small><b><span class="num" dir="ltr">100+</span><em>مليون</em></b><span>ريال سنويًا فأكثر</span></div>
+      <div class="v30-kpi in-v" style="--d:80ms"><small>الفروع</small><b class="num">7<em>فروع</em></b><span>3 في الغربية · 4 في الرياض</span></div>
+      <div class="v30-kpi in-v" style="--d:160ms"><small>التصنيع</small><b class="num">2<em>مصنعان</em></b><span>عسفان · جدة، والرياض</span></div>
+      <div class="v30-kpi in-v" style="--d:240ms"><small>مبيعات تراكمية 2027 – 2030</small><b><span class="num" dir="ltr">200+</span><em>مليون</em></b><span>ريال على أربع سنوات</span></div>
+    </div>
+
+    <div class="v30-grid">
+      <div class="v30-card in-v">
+        <div class="v30-top">
+          <div><h3>سلّم النمو السنوي</h3><small>مليون ريال · كل سنة تبني على التي قبلها</small></div>
+          <button class="replay" id="v30play" type="button">▶ شاهد الخطة</button>
+        </div>
+        <svg id="v30bars" viewBox="0 0 600 380" role="img" aria-label="مبيعات مستهدفة: 2.85 مليون في آخر 12 شهرًا، 14.24 مليون في 2027، 32 مليون في 2028، 60 مليون في 2029، و100 مليون فأكثر في 2030"></svg>
+      </div>
+      <div class="v30-card in-v" style="--d:120ms">
+        <div class="v30-top">
+          <div><h3>خريطة التوسع</h3><small id="v30mapSub">المنطقة الغربية: جدة · مكة · المدينة</small></div>
+          <span class="sbadge"><i style="background:#f5d38e"></i><b class="num" id="v30badge">2027</b></span>
+        </div>
+        <svg id="v30map" viewBox="0 0 640 400" role="img" aria-label="خريطة توضيحية لمراحل التوسع: فروع الغربية، فروع الرياض، مصنعا عسفان والرياض، والتصدير"></svg>
+        <div class="v30-count" aria-live="polite">
+          <div><small>الفروع</small><b class="num" id="v30cB">3</b></div>
+          <div><small>المصانع</small><b id="v30cF">—</b></div>
+          <div><small>عقود التوريد</small><b id="v30cC">—</b></div>
+          <div><small>التصدير</small><b id="v30cE">—</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="v30-road" id="v30road" role="group" aria-label="مراحل الخطة"></div>
+    <div class="v30-foot in-v">
+      <span class="ptag">خطة استراتيجية مستهدفة للنقاش · متوسط نمو سنوي ×2.5 حتى 2030</span>
+    </div>
+
+    </div>
+
+    <div class="ms-block">
+      <div class="ms-head in-v">
+        <div><span class="ms-n">05 · محركات الإيراد</span><h3>خمسة مصادر دخل، لا مصدر واحد.</h3>
+        <p>كيف تتوزع المبيعات المستهدفة سنويًا بين الفروع والمتجر الإلكتروني والمواسم وعقود التوريد والتصدير. اضغط على سنة أو على مصدر.</p></div>
+      </div>
+      <div class="ms-mix" id="msMix">
+        <div class="ms-card ms-mixc in-v">
+          <svg id="msMixSvg" viewBox="0 0 560 330" role="img" aria-label="توزيع المبيعات المستهدفة حسب المصدر من 2027 إلى 2030"></svg>
+          <div class="ms-eng" id="msEng" role="group" aria-label="اختر مصدر الدخل"></div>
+        </div>
+        <div class="ms-card ms-brk ms-glow in-v" style="--d:120ms" aria-live="polite">
+          <h4 id="msBrkT">2030 · مزيج المبيعات المستهدف</h4>
+          <div class="tot"><span class="num" dir="ltr" id="msBrkV">100+</span><em>مليون ريال</em></div>
+          <div id="msBrkR"></div>
+          <p id="msBrkP"></p>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="ms-block">
+      <div class="ms-head in-v">
+        <div><span class="ms-n">06 · الجدول التنفيذي</span><h3>16 ربعًا، كل خطوة في موعدها.</h3>
+        <p>متى يفتح كل فرع، ومتى يُبنى كل مصنع ثم يبدأ تشغيله، ومتى تبدأ العقود والتصدير، من الربع الأول 2027 حتى الربع الأخير 2030.</p></div>
+      </div>
+      <div class="ms-card ms-gantt in-v" id="msGantt"><div class="gt" id="msGt"></div>
+        <div class="gt-leg"><span><i style="background:repeating-linear-gradient(135deg,rgba(245,211,142,.5) 0 4px,rgba(245,211,142,.16) 4px 8px)"></i>تجهيز وإنشاء</span><span><i style="background:linear-gradient(90deg,#c99a3e,#ffe8b3)"></i>تشغيل</span><span><i style="background:linear-gradient(90deg,#2f6f68,#8ac6be)"></i>عقود التوريد</span><span><i style="background:linear-gradient(90deg,#3f5f8f,#a9c8f0)"></i>التصدير</span><span>◆ محطة رئيسية</span></div>
+      </div>
+    </div>
+
+    <div class="ms-block">
+      <div class="ms-head in-v">
+        <div><span class="ms-n">07 · السيناريوهات والنموذج المالي</span><h3>ثلاثة مسارات، وكلها نمو.</h3>
+        <p>حتى المسار المتحفظ يضاعف المبيعات أكثر من 25 مرة بحلول 2030. اختر المسار، ثم جرّب افتراضاتك بنفسك في النموذج التفاعلي.</p></div>
+      </div>
+      <div class="ms-scn" id="msScn" data-s="1">
+        <div class="ms-card ms-scc in-v">
+          <div class="ms-tabs" id="msTabs" role="group" aria-label="اختر السيناريو">
+            <button type="button" data-s="0" aria-pressed="false">متحفظ</button>
+            <button type="button" data-s="1" aria-pressed="true">أساسي</button>
+            <button type="button" data-s="2" aria-pressed="false">طموح</button>
+          </div>
+          <svg id="msScSvg" viewBox="0 0 600 320" role="img" aria-label="ثلاثة سيناريوهات للمبيعات حتى 2030: متحفظ 75 مليونًا، أساسي 100 مليون، طموح 130 مليونًا"></svg>
+        </div>
+        <div class="ms-card ms-scd ms-glow in-v" style="--d:120ms" aria-live="polite">
+          <h4 id="msScT">السيناريو الأساسي · 2030</h4>
+          <div class="v"><span class="num" id="msScV">100</span><em>مليون ريال</em></div>
+          <ul id="msScL"></ul>
+          <p id="msScP"></p>
+        </div>
+      </div>
+
+      <div class="ms-model" id="msModel">
+        <div class="ms-card ms-inp in-v">
+          <h4>النموذج التفاعلي · مبيعات 2030</h4>
+          <p>حرّك الافتراضات، والنموذج يعيد الحساب فورًا.</p>
+          <div class="mi"><label for="mBr"><i style="background:#e0413f"></i>عدد الفروع</label><output id="oBr"></output><input type="range" id="mBr" min="5" max="12" step="1" value="7"></div>
+          <div class="mi"><label for="mAv"><i style="background:#e0413f"></i>متوسط مبيعات الفرع سنويًا</label><output id="oAv"></output><input type="range" id="mAv" min="3" max="9" step="0.5" value="5"></div>
+          <div class="mi"><label for="mOn"><i style="background:#d8a64a"></i>المتجر الإلكتروني</label><output id="oOn"></output><input type="range" id="mOn" min="8" max="30" step="1" value="15"></div>
+          <div class="mi"><label for="mCn"><i style="background:#45a89c"></i>عدد عقود التوريد</label><output id="oCn"></output><input type="range" id="mCn" min="10" max="90" step="5" value="50"></div>
+          <div class="mi"><label for="mCv"><i style="background:#45a89c"></i>متوسط قيمة العقد سنويًا</label><output id="oCv"></output><input type="range" id="mCv" min="0.3" max="1.2" step="0.05" value="0.6"></div>
+          <div class="mi"><label for="mEx"><i style="background:#7aa7e0"></i>التصدير</label><output id="oEx"></output><input type="range" id="mEx" min="0" max="30" step="1" value="12"></div>
+          <div class="mi"><label for="mSe"><i style="background:#f3d9a0"></i>المواسم: رمضان والأضاحي</label><output id="oSe"></output><input type="range" id="mSe" min="4" max="20" step="1" value="8"></div>
+        </div>
+        <div class="ms-card ms-out ms-glow in-v" style="--d:120ms" aria-live="polite">
+          <svg viewBox="0 0 300 190" aria-hidden="true">
+            <defs><linearGradient id="gArcG" x1="0" x2="1"><stop offset="0" stop-color="#c99a3e"/><stop offset="1" stop-color="#fff0c8"/></linearGradient></defs>
+            <path d="M30 160 A120 120 0 0 1 270 160" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="16" stroke-linecap="round"/>
+            <path id="gArc" class="gArc" d="M30 160 A120 120 0 0 1 270 160" fill="none" stroke="url(#gArcG)" stroke-width="16" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+            <line x1="217.3" y1="75.6" x2="232.3" y2="56.8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><text x="244" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe8b3">الهدف 100</text>
+            <text id="gVal" x="150" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#fff" direction="ltr">100</text>
+            <text x="150" y="168" text-anchor="middle" font-size="13" font-weight="700" fill="#d9c9a8">مليون ريال · 2030</text>
+          </svg>
+          <div class="verdict" id="gVer"></div>
+          <div class="derived">
+            <div><small>حصة العقود والتصدير</small><b class="num" id="dB2b">42%</b></div>
+            <div><small>متوسط النمو السنوي من اليوم</small><b class="num" id="dCagr">×2.4</b></div>
+            <div><small>كمية اللحوم المقدّرة سنويًا</small><b id="dTon">1,430 طن</b></div>
+            <div><small>متوسط المبيعات اليومية</small><b id="dDay">274 ألف ريال</b></div>
+          </div>
+          <button class="ms-reset" id="mReset" type="button">↺ العودة للخطة الأساسية</button>
+          <small style="font-size:11.5px;color:var(--dmute)">الكمية تقديرية على متوسط 70 ريالًا للكيلوجرام</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="ms-block">
+      <div class="ms-gcc">
+        <div class="in-v">
+          <span class="ms-n" style="font-size:13px;font-weight:800;color:#f5d38e">08 · التصدير</span>
+          <p class="big" style="margin-top:6px">الخليج يستورد معظم لحومه الحمراء، و<span>المملكة الأقرب لتغطيته.</span></p>
+          <p>تتصدر المملكة دول الخليج في إنتاج اللحوم الحمراء محليًا، بينما تعتمد الإمارات وقطر والكويت على الاستيراد لتغطية الجزء الأكبر من احتياجها.</p>
+          <p>مع تشغيل مصنعي عسفان والرياض في 2029، نبدأ التصدير ثم نوسّعه في 2030 نحو أسواق الخليج والمنطقة.</p>
+        </div>
+        <div class="ms-card ms-gccc in-v" id="msGcc" style="--d:120ms">
+          <div style="font-size:13px;font-weight:700;color:var(--dmute);margin-bottom:6px">نسبة الاكتفاء الذاتي من اللحوم الحمراء</div>
+          <div class="gbar"><span>السعودية</span><div class="t"><u data-w="61" style="background:linear-gradient(90deg,#c99a3e,#ffe8b3)"></u></div><b class="num">61%</b></div>
+          <div class="gbar"><span>عُمان</span><div class="t"><u data-w="46" style="--d:100ms;background:#8ac6be"></u></div><b class="num">46%</b></div>
+          <div class="gbar"><span>الكويت</span><div class="t"><u data-w="15" style="--d:200ms;background:#8ac6be"></u></div><b class="num">15%</b></div>
+          <div class="gbar"><span>قطر</span><div class="t"><u data-w="15" style="--d:300ms;background:#8ac6be"></u></div><b class="num">15%</b></div>
+          <div class="gbar"><span>الإمارات</span><div class="t"><u data-w="5" style="--d:400ms;background:#8ac6be"></u></div><b class="num" dir="ltr">&lt;5%</b></div>
+          <div style="font-size:12.5px;color:var(--dmute);margin-top:12px">كلما انخفضت النسبة، زاد الاعتماد على الاستيراد واتسعت فرصة التصدير.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ms-block">
+      <div class="ms-head in-v">
+        <div><span class="ms-n">09 · عناصر التمكين</span><h3>ما الذي يجعل الخطة قابلة للتنفيذ.</h3></div>
+      </div>
+      <div class="ms-en">
+        <div class="ms-e in-v"><b><i>١</i>علامة مثبتة الأداء</b><p>المعرض الرئيسي في جدة نما 19.9% في 2026 واستحوذ على 58.3% من مبيعاتها، وهو النموذج الذي نكرره في كل فرع جديد.</p><span class="proof">+19.9% نمو المعرض</span></div>
+        <div class="ms-e in-v" style="--d:80ms"><b><i>٢</i>قناة رقمية جاهزة للتوسع</b><p>المتجر الإلكتروني حقق 5.54 مليون ريال، أي 45.6% من إجمالي المبيعات، ويغطي أي مدينة جديدة من اليوم الأول.</p><span class="proof">45.6% من المبيعات</span></div>
+        <div class="ms-e in-v" style="--d:160ms"><b><i>٣</i>سلسلة إمداد متكاملة</b><p>مصنعان يغذيان 7 فروع وعقود التوريد، مع تحكم كامل في الجودة والتبريد والتكلفة من المصدر حتى العميل.</p><span class="proof">مصنعا عسفان والرياض</span></div>
+        <div class="ms-e in-v"><b><i>٤</i>خبرة المواسم الكبرى</b><p>رمضان وعيد الأضحى يصنعان ذروة المبيعات؛ فبراير 2026 حقق 460 ألف ريال، وموسم الأضاحي الأول 282 ألف ريال.</p><span class="proof">460 ألف في شهر واحد</span></div>
+        <div class="ms-e in-v" style="--d:80ms"><b><i>٥</i>إيراد متكرر من العقود</b><p>عقود توريد طويلة الأجل مع الشركات والمصانع والمستشفيات والبنوك تمنح دخلًا شهريًا ثابتًا يكمّل التجزئة.</p><span class="proof">30 مليون ريال مستهدفة في 2030</span></div>
+        <div class="ms-e in-v" style="--d:160ms"><b><i>٦</i>متوافقة مع رؤية 2030</b><p>تعزيز الأمن الغذائي ورفع الإنتاج المحلي وخدمة ضيوف الرحمن أولويات وطنية تتقاطع مع كل مرحلة من الخطة.</p><span class="proof">الأمن الغذائي · ضيوف الرحمن</span></div>
+      </div>
+      <details class="ms-src in-v">
+        <summary>مراجع بيانات السوق</summary>
+        <p>الهيئة العامة للإحصاء: تعداد 2022، وإحصاءات الأمن الغذائي 2024، وإحصاءات المنشآت الصحية. برنامج خدمة ضيوف الرحمن: التقرير السنوي 2025. مشروع المملكة للإفادة من الهدي والأضاحي: موسم 1446. تقديرات سوق اللحوم الحمراء والتموين وتوصيل البقالة من تقارير أبحاث السوق المنشورة في 2024 – 2026، ونمو الرياض من تقرير Knight Frank 2024. الأرقام بالريال محوّلة بسعر 3.75 ريال للدولار، ومستهدفات أغنام الوادي خطة استراتيجية مقترحة.</p>
+      </details>
+    </div>
+  </div>
+</section>
 
 <!-- CREATIVE CINEMA LAB: NEURAL REVENUE FLOW + JEDDAH MAP SCAN (CINEMA-SKILL) -->
 <section id="cinemaLab" aria-label="شبكة تدفق الإيرادات ومسح نطاق التغطية">
@@ -1386,7 +1962,7 @@ body.present .lbox{height:clamp(18px,4.2vh,40px)}
   <div class="wrap">
     <div class="th-rule in-v" aria-hidden="true"></div>
     <p class="kick dark-gold in-v" style="justify-content:center">خلاصة المسار الاستثماري</p>
-    <p class="th-quote in-v">نمو المعرض بنسبة <em>+19.9%</em> واستحواذه على <em>58.3%</em> من مبيعات 2026 يثبتان قوة العلامة على الأرض، ويؤسسان لانطلاقة <em>14.24 مليون ريال</em> في 2027.</p>
+    <p class="th-quote in-v">نمو المعرض بنسبة <em>+19.9%</em> واستحواذه على <em>58.3%</em> من مبيعات 2026 يثبتان قوة العلامة على الأرض، ويؤسسان لانطلاقة <em>14.24 مليون ريال</em> في 2027، وصولًا إلى <em>100 مليون ريال</em> فأكثر في 2030.</p>
     <div class="th-pills in-v">
       <span>41 شهرًا متواصلًا من الأرقام الفعلية</span>
       <span>3 قنوات بيع ومواسم قوية</span>
@@ -1501,7 +2077,7 @@ body.present .lbox{height:clamp(18px,4.2vh,40px)}
   </div>
 </section>
 
-<footer>جميع المبالغ بالريال السعودي وشاملة ضريبة القيمة المضافة (يونيو 2023 – أكتوبر 2026) · تصور 2027 مستهدف مبني على خمسة أضعاف آخر 12 شهرًا.</footer>
+<footer>جميع المبالغ بالريال السعودي وشاملة ضريبة القيمة المضافة (يونيو 2023 – أكتوبر 2026) · تصور 2027 مستهدف مبني على خمسة أضعاف آخر 12 شهرًا، ومستهدفات 2028 – 2030 خطة استراتيجية مقترحة.</footer>
 
 <script>
 {
@@ -2231,9 +2807,9 @@ function Cinema3D(canvas, cfg){
   const sp=$('sprog'),tn=$('topnav');
   addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;sp.style.width=(h>0?scrollY/h*100:0)+'%';tn.classList.toggle('scrolled',scrollY>40)},{passive:true});
 
-  const secs=[['snap','الملخص'],['sky','المشهد'],['timeline','المسار'],['story','الرحلة'],['years','السنوات'],['monthly','الأداء الشهري'],['channels','القنوات'],['showroom','المعرض'],['numbers','الأرقام'],['v2027','2027'],['plan','الخطة'],['brand','العلامة']].filter(([id])=>$(id));
+  const secs=[['snap','الملخص'],['sky','المشهد'],['timeline','المسار'],['story','الرحلة'],['years','السنوات'],['monthly','الأداء الشهري'],['channels','القنوات'],['showroom','المعرض'],['numbers','الأرقام'],['v2027','2027'],['plan','الخطة'],['v2030','2030'],['brand','العلامة']].filter(([id])=>$(id));
   $('rail').innerHTML=secs.map(([id,n])=>`<a href="#${id}" data-id="${id}"><span>${n}</span></a>`).join('');
-  const subs={snap:'أهم الأرقام',sky:'مشهد ثلاثي الأبعاد',timeline:'مسار السنوات',story:'القلم يرسم 41 شهرًا',years:'السنوات',monthly:'الأشهر والمقارنات',channels:'نصيب كل قناة',showroom:'مقارنة المعرض',numbers:'المواسم والأداء',v2027:'سنة النجاح الكبير',plan:'الطريق إلى 14.24 مليون',brand:'أغنام الوادي'};
+  const subs={snap:'أهم الأرقام',sky:'مشهد ثلاثي الأبعاد',timeline:'مسار السنوات',story:'القلم يرسم 41 شهرًا',years:'السنوات',monthly:'الأشهر والمقارنات',channels:'نصيب كل قناة',showroom:'مقارنة المعرض',numbers:'المواسم والأداء',v2027:'سنة النجاح الكبير',plan:'الطريق إلى 14.24 مليون',v2030:'دراسة السوق والطريق إلى 100 مليون',brand:'أغنام الوادي'};
   const sheet=$('sheet'),mb=$('menubtn');
   sheet.innerHTML=secs.map(([id,n])=>`<a href="#${id}">${n}<small>${subs[id]||''}</small></a>`).join('');
   const tog=o=>{sheet.classList.toggle('on',o);mb.setAttribute('aria-expanded',o)};
@@ -2750,6 +3326,286 @@ addEventListener('resize',frame);setChanYear(2023);
     new ResizeObserver(()=>{if(!playing)size()}).observe(cv);
     box.addEventListener('click',play);
     const so=new IntersectionObserver(es=>{if(es[0].isIntersecting){so.disconnect();play()}},{threshold:.6});so.observe(box);
+  }
+}
+
+/* === V11 VISION 2030 === */
+{
+  const sec=document.getElementById('v2030');
+  if(sec){
+  const NS='http://www.w3.org/2000/svg',RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const P=[
+    {y:2027,v:14.24,lab:'14.24',x:'×5',ph:'المرحلة الأولى',t:'تغطية المنطقة الغربية',
+     b:['فرع جدة','فرع مكة المكرمة','فرع المدينة المنورة','المتجر الإلكتروني يغطي الغربية بالتوصيل المبرد'],
+     sub:'المنطقة الغربية: جدة · مكة · المدينة',c:['3','—','—','—']},
+    {y:2028,v:32,lab:'32',x:'×2.2',ph:'المرحلة الثانية',t:'الانطلاق إلى الرياض',
+     b:['4 فروع تغطي الرياض','7 فروع في منطقتين','بدء إنشاء مصنع عسفان · جدة'],
+     sub:'الرياض: 4 فروع · مصنع عسفان قيد الإنشاء',c:['7','1 قيد الإنشاء','—','—']},
+    {y:2029,v:60,lab:'60',x:'×1.9',ph:'المرحلة الثالثة',t:'التصنيع وعقود التوريد',
+     b:['مصنع عسفان يغطي الغربية كاملة','مصنع الرياض يغطي الرياض','عقود توريد كبرى: شركات، مصانع، مستشفيات، بنوك','بداية التصدير خارج المملكة'],
+     sub:'مصنعان يغذيان 7 فروع · عقود توريد كبرى',c:['7','2','كبرى','بداية']},
+    {y:2030,v:105,lab:'100+',x:'×1.75',ph:'المرحلة الرابعة',t:'التصدير والريادة',
+     b:['توسيع التصدير إلى أسواق الخليج والمنطقة','تشغيل كامل للمصنعين وعقود التوريد','مبيعات سنوية 100 مليون ريال فأكثر'],
+     sub:'التصدير إلى الخليج والمنطقة · 100+ مليون',c:['7','2','موسعة','الخليج والمنطقة']}];
+  const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
+
+  /* growth staircase */
+  const bs=document.getElementById('v30bars');
+  const defs=el('defs',{},bs);
+  const lg=el('linearGradient',{id:'v30g',x1:0,y1:0,x2:0,y2:1},defs);
+  el('stop',{offset:0,'stop-color':'#fff0c8'},lg);el('stop',{offset:.35,'stop-color':'#e3b55c'},lg);el('stop',{offset:1,'stop-color':'#7a4f16'},lg);
+  const lb=el('linearGradient',{id:'v30b',x1:0,y1:0,x2:0,y2:1},defs);
+  el('stop',{offset:0,'stop-color':'#ff8a6a'},lb);el('stop',{offset:1,'stop-color':'#7a1d20'},lb);
+  const B=[{y:'آخر 12 شهرًا',v:2.85,lab:'2.85'},...P.map(p=>({y:String(p.y),v:p.v,lab:p.lab,x:p.x}))];
+  const base=318,Hm=250,W0=600,step=W0/B.length,bw=62;
+  for(let g=0;g<=4;g++){const yy=base-Hm*g/4;el('line',{x1:10,x2:590,y1:yy,y2:yy,stroke:'rgba(255,255,255,.06)'},bs)}
+  const tops=[],bars=[],labs=[];
+  B.forEach((d,i)=>{
+    const cx=W0-step*(i+.5),h=Math.max(6,Hm*d.v/105);   // RTL: oldest on the right
+    tops.push([cx,base-h]);
+    const r=el('rect',{x:cx-bw/2,y:base-h,width:bw,height:h,rx:10,fill:i?'url(#v30g)':'url(#v30b)',class:'vb'},bs);
+    r.style.transitionDelay=(i*140)+'ms';bars.push(r);
+    el('rect',{x:cx-bw/2+6,y:base-h+4,width:6,height:Math.max(0,h-10),rx:3,fill:'rgba(255,255,255,.28)',class:'vb'},bs).style.transitionDelay=(i*140)+'ms';
+    const g=el('g',{class:'vlab'},bs);g.style.transitionDelay=(500+i*140)+'ms';
+    const tv=el('text',{x:cx,y:base-h-12,'text-anchor':'middle',direction:'ltr','font-size':i==B.length-1?24:18,'font-weight':800,fill:'#fff'},g);tv.textContent=d.lab;
+    const ty=el('text',{x:cx,y:base+26,'text-anchor':'middle','font-size':14,'font-weight':700,fill:i?'#f5d38e':'#d9c9a8'},g);ty.textContent=d.y;
+    labs.push(g);
+  });
+  B.forEach((d,i)=>{if(!d.x)return;const a=tops[i-1],b=tops[i];const mx=(a[0]+b[0])/2,my=Math.min(a[1],b[1])-34;
+    const g=el('g',{class:'vlab'},bs);g.style.transitionDelay=(900+i*140)+'ms';
+    el('rect',{x:mx-24,y:my-13,width:48,height:22,rx:11,class:'vchip'},g);
+    el('text',{x:mx,y:my+3,'text-anchor':'middle',direction:'ltr',class:'vx'},g).textContent=d.x;labs[i].chip=g});
+  el('path',{d:'M'+tops.map(p=>p.join(',')).join(' L'),fill:'none',stroke:'#ffe8b3','stroke-width':2,'stroke-linejoin':'round',class:'vline',opacity:.8},bs);
+  tops.forEach((p,i)=>{const c=el('circle',{cx:p[0],cy:p[1],r:4,fill:'#fff3d6',class:'vlab'},bs);c.style.transitionDelay=(700+i*140)+'ms'});
+
+  /* expansion map (schematic, not to scale) */
+  const mp=document.getElementById('v30map');
+  const md=el('defs',{},mp);
+  const rg=el('radialGradient',{id:'v30z'},md);el('stop',{offset:0,'stop-color':'rgba(245,211,142,.20)'},rg);el('stop',{offset:1,'stop-color':'rgba(245,211,142,0)'},rg);
+  const gr=el('pattern',{id:'v30dots',width:16,height:16,patternUnits:'userSpaceOnUse'},md);el('circle',{cx:2,cy:2,r:1,fill:'rgba(255,255,255,.08)'},gr);
+  el('rect',{x:0,y:0,width:640,height:400,rx:18,fill:'url(#v30dots)'},mp);
+  // Red Sea hint + region auras
+  el('path',{d:'M26 8 C48 120 58 240 108 396',fill:'none',stroke:'rgba(80,140,180,.25)','stroke-width':26,'stroke-linecap':'round'},mp);
+  el('text',{x:30,y:110,class:'msub',transform:'rotate(76 30 110)'},mp).textContent='البحر الأحمر';
+  const zW=el('ellipse',{cx:190,cy:215,rx:150,ry:175,fill:'url(#v30z)',class:'mz'},mp);
+  const zR=el('ellipse',{cx:450,cy:205,rx:120,ry:110,fill:'url(#v30z)',class:'mz',opacity:.15},mp);
+  el('text',{x:190,y:30,'text-anchor':'middle',class:'msub'},mp).textContent='المنطقة الغربية';
+  el('text',{x:450,y:96,'text-anchor':'middle',class:'msub'},mp).textContent='المنطقة الوسطى';
+  const C={med:[250,92],asf:[176,170],jed:[140,262],mak:[240,292],ryd:[455,205]};
+  const links=[],exps=[];
+  const link=(a,b,stage)=>{const l=el('path',{d:`M${a[0]},${a[1]} Q${(a[0]+b[0])/2},${Math.min(a[1],b[1])-40} ${b[0]},${b[1]}`,fill:'none',stroke:'#e8bf6a','stroke-width':1.6,class:'mlink'},mp);links.push([l,stage]);return l};
+  // export arcs
+  const ex1=el('path',{d:`M${C.jed[0]},${C.jed[1]} C 90 300, 40 330, 8 360`,fill:'none',stroke:'#ff9a6a','stroke-width':2,class:'mexp','marker-end':''},mp);
+  const ex2=el('path',{d:`M${C.ryd[0]},${C.ryd[1]} C 520 170, 580 150, 632 120`,fill:'none',stroke:'#ff9a6a','stroke-width':2,class:'mexp'},mp);
+  exps.push(ex1,ex2);
+  const exL1=el('text',{x:14,y:388,'text-anchor':'end',class:'mtxt',opacity:0},mp);exL1.textContent='تصدير إقليمي';
+  const exL2=el('text',{x:630,y:104,'text-anchor':'start',class:'mtxt',opacity:0},mp);exL2.textContent='أسواق الخليج';
+  ['jed','mak','med'].forEach(k=>link(C.asf,C[k],2));
+  const rb=[[-30,-22],[30,-22],[-30,24],[30,24]].map(o=>[C.ryd[0]+o[0],C.ryd[1]+o[1]]);
+  link([C.ryd[0],C.ryd[1]+62],C.ryd,2);
+  link(C.jed,C.ryd,1).setAttribute('stroke-width',1.1);
+  const nodes=[];
+  const node=(p,label,sub,stage,kind,lx,ly,anchor)=>{
+    const g=el('g',{class:'mn'},mp);g.dataset.stage=stage;
+    if(kind==='fac'){el('rect',{x:p[0]-11,y:p[1]-11,width:22,height:22,rx:5,fill:'rgba(245,211,142,.25)',stroke:'#f5d38e','stroke-width':2,class:'fac'},g);
+      el('path',{d:`M${p[0]-6},${p[1]+5} V${p[1]-2} L${p[0]-1},${p[1]+1} V${p[1]-2} L${p[0]+4},${p[1]+1} V${p[1]-6} H${p[0]+6} V${p[1]+5} Z`,fill:'#ffe8b3'},g)}
+    else{el('circle',{cx:p[0],cy:p[1],r:kind==='hq'?11:8,fill:'none',stroke:kind==='hq'?'#ff8a6a':'#f5d38e','stroke-width':1.5,class:'mpulse'},g);
+      el('circle',{cx:p[0],cy:p[1],r:kind==='hq'?8:6,fill:kind==='hq'?'#ff6a52':'#f5d38e',stroke:'#1a0f0c','stroke-width':2},g)}
+    if(label){el('text',{x:lx??p[0],y:ly??p[1]-16,'text-anchor':anchor||'middle',class:'mtxt'},g).textContent=label;
+      if(sub)el('text',{x:lx??p[0],y:(ly??p[1]-16)+14,'text-anchor':anchor||'middle',class:'msub'},g).textContent=sub}
+    nodes.push(g);return g};
+  node(C.jed,'جدة','المعرض الرئيسي · حي مشرفة',-1,'hq',C.jed[0]+4,C.jed[1]+28,'middle');
+  node([C.jed[0]+20,C.jed[1]-20],'','',0,'br');
+  node(C.mak,'مكة المكرمة','فرع',0,'br',C.mak[0]+16,C.mak[1]+4,'end');
+  node(C.med,'المدينة المنورة','فرع',0,'br',C.med[0]+16,C.med[1]+4,'end');
+  rb.forEach((p,i)=>node(p,i==0?'الرياض':'',i==0?'4 فروع':'',1,'br',C.ryd[0],C.ryd[1]-44));
+  const fA=node(C.asf,'مصنع عسفان','جدة · يغطي الغربية',2,'fac',C.asf[0]-18,C.asf[1]-2,'start');
+  node([C.ryd[0],C.ryd[1]+62],'مصنع الرياض','يغطي الرياض',2,'fac',C.ryd[0],C.ryd[1]+90);
+
+  /* roadmap + state */
+  const road=document.getElementById('v30road');
+  road.innerHTML=P.map((p,i)=>`<button class="v30ph v30-ph in-v" type="button" data-i="${i}" style="--d:${i*90}ms"><span class="pp"></span>
+    <small>${p.ph}</small><div class="py"><b class="num">${p.y}</b><span class="num">${p.lab} م</span></div><h4>${p.t}</h4><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul></button>`).join('');
+  const phs=[...road.querySelectorAll('.v30-ph')];
+  if(window.__inV)phs.forEach(e=>window.__inV(e));else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});phs.forEach(e=>io.observe(e))}
+  const $=id=>document.getElementById(id);let cur=-1,timer=0,auto=false;
+  function set(i,still){
+    cur=i;const p=P[i];
+    phs.forEach((e,j)=>{e.classList.toggle('act',j===i);e.classList.toggle('done',j<i);e.classList.toggle('still',!!still)});
+    bars.forEach((r,j)=>{const k=j-1;r.classList.toggle('fut',k>i);r.classList.toggle('act',k===i)});
+    labs.forEach((g,j)=>{const k=j-1;g.classList.toggle('fut',k>i);if(g.chip)g.chip.classList.toggle('fut',k>i)});
+    nodes.forEach(g=>{const st=+g.dataset.stage;const on=st<=i;const build=g.querySelector('.fac')&&st===2&&i===1&&g===fA;
+      g.classList.toggle('on',on);g.classList.toggle('build',build)});
+    links.forEach(([l,st])=>l.classList.toggle('on',st<=i));
+    zR.setAttribute('opacity',i>=1?1:.15);
+    exps[0].classList.toggle('on',i>=2);exps[1].classList.toggle('on',i>=3);exps[0].classList.toggle('big',i>=3);
+    exL1.setAttribute('opacity',i>=2?1:0);exL2.setAttribute('opacity',i>=3?1:0);
+    const ac=phs[i],rr=road.getBoundingClientRect();if(road.scrollWidth>road.clientWidth+4&&rr.top>=0&&rr.bottom<=innerHeight)ac.scrollIntoView({block:'nearest',inline:'center',behavior:RM?'auto':'smooth'});
+    $('v30badge').textContent=p.y;$('v30mapSub').textContent=p.sub;
+    ['v30cB','v30cF','v30cC','v30cE'].forEach((id,j)=>$(id).textContent=p.c[j]);
+  }
+  const STEP=3400;
+  function play(){clearTimeout(timer);auto=true;road.style.setProperty('--dur',STEP+'ms');let i=0;
+    const go=()=>{set(i,false);if(i<P.length-1){i++;timer=setTimeout(go,STEP)}else{auto=false;timer=setTimeout(()=>set(P.length-1,true),STEP)}};go()}
+  phs.forEach((e,i)=>e.addEventListener('click',()=>{clearTimeout(timer);auto=false;set(i,true)}));
+  $('v30play').addEventListener('click',()=>{bs.classList.remove('on');requestAnimationFrame(()=>requestAnimationFrame(()=>{bs.classList.add('on');RM?set(3,true):play()}))});
+  set(0,true);
+  const so=new IntersectionObserver(es=>{if(es[0].isIntersecting){so.disconnect();bs.classList.add('on');RM?set(3,true):setTimeout(play,500)}},{threshold:.35});so.observe(bs);
+  }
+}
+
+/* === V12 MARKET STUDY === */
+{
+  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,NS='http://www.w3.org/2000/svg';
+  const once=(el,fn,th=.3)=>{if(!el)return;const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();fn()}},{threshold:th});io.observe(el)};
+  /* opportunity rings */
+  const opp=document.getElementById('msOpp');
+  if(opp){once(opp,()=>opp.classList.add('on'),.25);
+    const pick=l=>{if(opp.dataset.hi===String(l)){delete opp.dataset.hi;l=-1}else opp.dataset.hi=l;
+      opp.querySelectorAll('.ms-l').forEach(b=>b.classList.toggle('act',+b.dataset.l===l))};
+    opp.querySelectorAll('.ms-l').forEach(b=>{b.addEventListener('click',()=>pick(+b.dataset.l));b.addEventListener('mouseenter',()=>{opp.dataset.hi=b.dataset.l});b.addEventListener('mouseleave',()=>{if(!b.classList.contains('act'))delete opp.dataset.hi})});
+    opp.querySelectorAll('.ring').forEach(g=>g.addEventListener('click',()=>pick(+g.dataset.l)));}
+  /* count-ups */
+  document.querySelectorAll('#msDrv [data-cu]').forEach(el=>{
+    const to=+el.dataset.cu,dp=+el.dataset.dp||0,pre=el.dataset.pre||'';
+    once(el,()=>{if(RM)return;const t0=performance.now(),D=1500;const f=n=>{const k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);el.textContent=pre+(to*e).toFixed(dp);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)},.6)});
+  /* cities */
+  const ci=document.getElementById('msCities');
+  if(ci)once(ci,()=>{ci.classList.add('on');ci.querySelectorAll('.ms-bar i').forEach(i=>i.style.width=i.dataset.w+'%');
+    ci.querySelectorAll('.ms-bar span').forEach(sp=>{sp.style.insetInlineStart=`min(calc(${sp.dataset.x}% + 10px), calc(100% - ${sp.offsetWidth}px))`;sp.style.top='-24px'})},.25);
+  /* GCC */
+  const gc=document.getElementById('msGcc');
+  if(gc)once(gc,()=>gc.querySelectorAll('u[data-w]').forEach(u=>u.style.width=u.dataset.w+'%'),.3);
+  /* revenue engines */
+  const mix=document.getElementById('msMix');
+  if(mix){
+    const E=[['الفروع والمعارض','#e0413f'],['المتجر الإلكتروني','#d8a64a'],['المواسم: رمضان والأضاحي','#f3d9a0'],['عقود التوريد المؤسسية','#45a89c'],['التصدير','#7aa7e0']];
+    const Y=[{y:2027,v:[8.5,4,1.74,0,0],t:'14.24',p:'ثلاثة فروع جديدة في الغربية ترفع مبيعات الفروع، والمتجر يغطي المدن الجديدة من اليوم الأول.'},
+             {y:2028,v:[18,7,3,4,0],t:'32',p:'فروع الرياض الأربعة تضاعف التجزئة، وتبدأ أولى عقود التوريد من الفروع القائمة.'},
+             {y:2029,v:[26,10,5,15,4],t:'60',p:'المصنعان يفتحان باب العقود الكبرى، وتنطلق أول شحنات التصدير.'},
+             {y:2030,v:[35,15,8,30,12],t:'100+',p:'أكثر من 40% من المبيعات من العقود والتصدير، ما يمنح الشركة دخلًا أكثر توازنًا واستقرارًا.'}];
+    const sv=document.getElementById('msMixSvg'),el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+    const base=282,H=240,cw=84,gap=(560-4*cw)/4,cols=[];
+    for(let g=0;g<=4;g++){const yy=base-H*g/4;el('line',{x1:0,x2:560,y1:yy,y2:yy,stroke:'rgba(255,255,255,.06)'},sv);
+      const tx=el('text',{x:2,y:yy-4,'font-size':11,fill:'#8f8a80',direction:'ltr','text-anchor':'start'},sv);tx.textContent=g*25}
+    Y.forEach((d,i)=>{const cx=560-gap/2-cw/2-i*(cw+gap);let acc=0;
+      const g=el('g',{class:'mcol',tabindex:0,role:'button','aria-label':`${d.y}: ${d.t} مليون ريال`},sv);
+      el('rect',{x:cx-cw/2-6,y:base-H*100/100-8,width:cw+12,height:H*100/100+8,rx:14,fill:'transparent',class:'mframe',stroke:'transparent'},g);
+      d.v.forEach((v,j)=>{if(!v)return;const h=H*v/100;const r=el('rect',{x:cx-cw/2,y:base-acc-h,width:cw,height:Math.max(1,h-2),rx:5,fill:E[j][1],class:'mseg','data-e':j},g);
+        r.style.transitionDelay=(i*160+j*90)+'ms';acc+=h});
+      const tl=el('text',{x:cx,y:base-acc-12,'text-anchor':'middle','font-size':i==3?22:17,'font-weight':800,fill:'#fff',direction:'ltr'},g);tl.textContent=d.t;
+      const yl=el('text',{x:cx,y:base+26,'text-anchor':'middle','font-size':14,'font-weight':700,fill:'#f5d38e'},g);yl.textContent=d.y;
+      g.addEventListener('click',()=>show(i));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i)}});cols.push(g)});
+    const eng=document.getElementById('msEng');
+    eng.innerHTML=E.map((e,j)=>`<button type="button" data-e="${j}" aria-pressed="false"><i style="background:${e[1]}"></i>${e[0]}</button>`).join('');
+    eng.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';
+      eng.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));if(on){b.setAttribute('aria-pressed','true');mix.dataset.e=b.dataset.e}else delete mix.dataset.e}));
+    function show(i){const d=Y[i],tot=d.v.reduce((a,b)=>a+b,0);cols.forEach((c,k)=>c.classList.toggle('act',k===i));
+      document.getElementById('msBrkT').textContent=`${d.y} · مزيج المبيعات المستهدف`;document.getElementById('msBrkV').textContent=d.t;
+      document.getElementById('msBrkR').innerHTML=d.v.map((v,j)=>`<div class="ms-row"><small><i style="background:${E[j][1]}"></i>${E[j][0]}</small><b>${v?`${v} مليون · <span dir="ltr">${Math.round(v/tot*100)}%</span>`:'—'}</b><div class="tr"><u style="background:${E[j][1]}" data-w="${v/tot*100}"></u></div></div>`).join('');
+      document.getElementById('msBrkP').textContent=d.p;
+      requestAnimationFrame(()=>document.querySelectorAll('#msBrkR u').forEach(u=>u.style.width=u.dataset.w+'%'))}
+    show(3);once(mix,()=>mix.classList.add('on'),.25);
+  }
+}
+
+/* === V13 ADVANCED STUDY === */
+{
+  const sec=document.getElementById('v2030');
+  if(sec){
+  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,NS='http://www.w3.org/2000/svg';
+  const once=(el,fn,th=.3)=>{if(!el)return;const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();fn()}},{threshold:th});io.observe(el)};
+  const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+
+  /* chapter outline numerals + sticky nav */
+  const blocks=[...sec.querySelectorAll('.ms-block')];const nav=document.getElementById('msNav');
+  const items=blocks.map((b,i)=>{const n=b.querySelector('.ms-n');const id='msc'+(i+1);b.id=id;
+    const t=(n?n.textContent:'').split('·');const num=(t[0]||'').trim(),name=(t[1]||'').trim();
+    const head=b.querySelector('.ms-head');if(head&&num){const big=document.createElement('span');big.className='ms-big num';big.setAttribute('aria-hidden','true');big.textContent=num;head.appendChild(big)}
+    return {id,num,name}});
+  nav.innerHTML=items.map(x=>`<a href="#${x.id}"><b class="num">${x.num}</b>${x.name}</a>`).join('')+'<span class="ms-navp"><i></i></span>';
+  const links=[...nav.querySelectorAll('a')],bar=nav.querySelector('.ms-navp i');
+  const vis=new Map();
+  const io=new IntersectionObserver(es=>{es.forEach(e=>vis.set(e.target.id,e.isIntersecting?e.intersectionRatio:0));
+    let best=null,bv=0;vis.forEach((v,k)=>{if(v>bv){bv=v;best=k}});
+    links.forEach(a=>{const on=a.getAttribute('href')==='#'+best;if(on&&!a.classList.contains('on')){a.classList.add('on');const nr=nav.getBoundingClientRect(),ar=a.getBoundingClientRect();if(ar.left<nr.left||ar.right>nr.right)nav.scrollBy({left:ar.left-nr.left-nr.width/2+ar.width/2,behavior:'smooth'})}else if(!on)a.classList.remove('on')})},{threshold:[0,.15,.3,.5,.75]});
+  blocks.forEach(b=>io.observe(b));
+  addEventListener('scroll',()=>{const r=sec.getBoundingClientRect();const p=Math.min(1,Math.max(0,(-r.top+innerHeight*.3)/(r.height-innerHeight*.5)));bar.style.width=(p*100)+'%'},{passive:true});
+
+  /* gold dust */
+  const cv=document.getElementById('msDust');
+  if(cv&&!RM){const cx=cv.getContext('2d');let W=0,H=0,run=false,raf=0;const P=Array.from({length:70},()=>({x:Math.random(),y:Math.random(),r:.6+Math.random()*1.8,s:.15+Math.random()*.5,a:.2+Math.random()*.6,p:Math.random()*6.28}));
+    const size=()=>{const d=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0)};
+    const tick=t=>{cx.clearRect(0,0,W,H);for(const q of P){q.y-=q.s/H*1.2;if(q.y<-.02){q.y=1.02;q.x=Math.random()}const tw=.55+.45*Math.sin(t*.0015+q.p);
+      cx.fillStyle=`rgba(255,226,160,${q.a*tw})`;cx.beginPath();cx.arc(q.x*W+Math.sin(t*.0004+q.p)*12,q.y*H,q.r,0,6.283);cx.fill()}if(run)raf=requestAnimationFrame(tick)};
+    size();addEventListener('resize',size);
+    new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!run){run=true;raf=requestAnimationFrame(tick)}else if(!v){run=false;cancelAnimationFrame(raf)}}).observe(cv);}
+
+  /* Gantt */
+  const gt=document.getElementById('msGt');
+  if(gt){let h='';
+    [2027,2028,2029,2030].forEach((y,i)=>{h+=`<div class="yh num" style="grid-column:${2+i*4}/span 4">${y}</div>`;for(let q=0;q<4;q++)h+=`<div class="qh num" style="grid-column:${2+i*4+q}">ر${q+1}</div>`});
+    const Q=(y,q)=>2+(y-2027)*4+(q-1);
+    const rows=[
+      ['فرع جدة الجديد','#f5d38e',[['b',2027,1,2027,1,''],['l',2027,2,2030,4,'تشغيل']],[[2027,2]]],
+      ['فرع مكة المكرمة','#f5d38e',[['b',2027,1,2027,2,''],['l',2027,3,2030,4,'تشغيل']],[[2027,3]]],
+      ['فرع المدينة المنورة','#f5d38e',[['b',2027,2,2027,3,''],['l',2027,4,2030,4,'تشغيل']],[[2027,4]]],
+      ['فروع الرياض الأربعة','#f5d38e',[['b',2027,4,2028,1,''],['l',2028,2,2030,4,'افتتاح متتابع ثم تشغيل']],[[2028,2],[2028,4]]],
+      ['مصنع عسفان · جدة','#ffe8b3',[['b',2028,2,2029,1,'إنشاء'],['l',2029,2,2030,4,'تشغيل · يغطي الغربية']],[[2029,2]]],
+      ['مصنع الرياض','#ffe8b3',[['b',2028,4,2029,3,'إنشاء'],['l',2029,4,2030,4,'تشغيل']],[[2029,4]]],
+      ['عقود التوريد','#8ac6be',[['t',2028,2,2028,4,'عقود أولى'],['t',2029,1,2030,4,'شركات · مصانع · مستشفيات · بنوك']],[[2029,1]]],
+      ['التصدير','#a9c8f0',[['b',2029,1,2029,2,'تراخيص'],['x',2029,3,2030,4,'الخليج والمنطقة']],[[2029,3]]],
+      ['المتجر الإلكتروني','#d8a64a',[['l',2027,1,2030,4,'يغطي كل مدينة جديدة من يوم افتتاحها']],[]]];
+    rows.forEach((r,i)=>{const row=3+i;h+=`<div class="rl" style="grid-row:${row}"><i style="background:${r[1]}"></i>${r[0]}</div>`;
+      r[2].forEach((b,j)=>{const c0=Q(b[1],b[2]),c1=Q(b[3],b[4]);h+=`<div class="bar ${b[0]}" style="grid-row:${row};grid-column:${c0}/${c1+1};--d:${i*110+j*260}ms"><span>${b[5]}</span></div>`});
+      r[3].forEach(m=>{h+=`<div class="gms" style="grid-row:${row};grid-column:${Q(m[0],m[1])};--d:${i*110+700}ms" title="محطة"></div>`})});
+    for(let c=2;c<18;c++)h+=`<div class="gl${(c-2)%4===0?' yr':''}" style="grid-column:${c}"></div>`;
+    gt.innerHTML=h;
+    // milestones sit on top of bars: place them after bars in DOM order already; ensure they overlap the bar start
+    gt.querySelectorAll('.gms').forEach(m=>{m.style.justifySelf='start';m.style.marginInlineStart='-6px'});
+    once(document.getElementById('msGantt'),()=>document.getElementById('msGantt').classList.add('on'),.25);}
+
+  /* scenarios */
+  const scn=document.getElementById('msScn');
+  if(scn){const SC=[{n:'متحفظ',c:'#8ac6be',v:[10,22,45,75],p:'افتتاحات أبطأ وعقود أقل، ومع ذلك تتضاعف المبيعات أكثر من 25 مرة عن اليوم.'},
+      {n:'أساسي',c:'#f0c060',v:[14.24,32,60,100],p:'الخطة المعتمدة: الغربية ثم الرياض ثم التصنيع والعقود ثم التصدير.'},
+      {n:'طموح',c:'#ff8a6a',v:[17,40,80,130],p:'تشغيل مبكر للمصنعين، وعقود أكبر، وتصدير أوسع إلى الخليج.'}];
+    const sv=document.getElementById('msScSvg');const X=i=>570-i*130,base=280,Y=v=>base-v/140*230;
+    for(let g=0;g<=140;g+=35){el('line',{x1:20,x2:580,y1:Y(g),y2:Y(g),stroke:'rgba(255,255,255,.06)'},sv);el('text',{x:4,y:Y(g)+4,'font-size':11,fill:'#8f8a80',direction:'ltr','text-anchor':'start'},sv).textContent=g}
+    ['اليوم','2027','2028','2029','2030'].forEach((t,i)=>el('text',{x:X(i),y:base+24,'text-anchor':'middle','font-size':13,'font-weight':700,fill:i?'#f5d38e':'#d9c9a8'},sv).textContent=t);
+    const defs=el('defs',{},sv);
+    SC.forEach((s,k)=>{const lg=el('linearGradient',{id:'scg'+k,x1:0,y1:0,x2:0,y2:1},defs);el('stop',{offset:0,'stop-color':s.c,'stop-opacity':.35},lg);el('stop',{offset:1,'stop-color':s.c,'stop-opacity':0},lg);
+      const pts=[[X(0),Y(2.85)],...s.v.map((v,i)=>[X(i+1),Y(v)])];
+      const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');
+      el('path',{d:d+` L${X(4)},${base} L${X(0)},${base} Z`,fill:`url(#scg${k})`,class:'sca','data-s':k},sv);
+      const l=el('path',{d,stroke:s.c,class:'scl','data-s':k},sv);l.style.transitionDelay=(k*250)+'ms';
+      pts.slice(1).forEach((p,i)=>{const g=el('g',{class:'scd','data-s':k},sv);el('circle',{cx:p[0],cy:p[1],r:4.5,fill:s.c,stroke:'#120b0c','stroke-width':2},g);
+        if(i===3){el('text',{x:p[0]-12,y:p[1]+5,'text-anchor':'start','font-size':15,'font-weight':800,fill:s.c},g).textContent=s.v[3]+' م'}})});
+    el('circle',{cx:X(0),cy:Y(2.85),r:5,fill:'#ff6a52',stroke:'#120b0c','stroke-width':2},sv);
+    const tabs=[...document.querySelectorAll('#msTabs button')];
+    const set=k=>{scn.dataset.s=k;tabs.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.s===k)));const s=SC[k];
+      document.getElementById('msScT').textContent=`السيناريو ${s.n==='أساسي'?'الأساسي':s.n==='متحفظ'?'المتحفظ':'الطموح'} · 2030`;
+      document.getElementById('msScV').textContent=s.v[3]+(k===1?'+':'');
+      const cum=s.v.reduce((a,b)=>a+b,0);
+      document.getElementById('msScL').innerHTML=s.v.map((v,i)=>`<li><span>${2027+i}</span><b>${v} مليون</b></li>`).join('')+`<li><span>التراكمي 2027 – 2030</span><b>${Math.round(cum)} مليون</b></li>`;
+      document.getElementById('msScP').textContent=s.p};
+    tabs.forEach(b=>b.addEventListener('click',()=>set(+b.dataset.s)));set(1);
+    once(scn,()=>scn.classList.add('on'),.3);}
+
+  /* interactive model */
+  const md=document.getElementById('msModel');
+  if(md){const $=id=>document.getElementById(id);const ids=['mBr','mAv','mOn','mCn','mCv','mEx','mSe'];const def={};ids.forEach(i=>def[i]=$(i).value);
+    const fm=v=>(Math.round(v*10)/10).toLocaleString('en-US');
+    function calc(){const br=+$('mBr').value,av=+$('mAv').value,on=+$('mOn').value,cn=+$('mCn').value,cvv=+$('mCv').value,ex=+$('mEx').value,se=+$('mSe').value;
+      $('oBr').textContent=br+' فروع';$('oAv').textContent=fm(av)+' مليون';$('oOn').textContent=on+' مليون';$('oCn').textContent=cn+' عقدًا';$('oCv').textContent=fm(cvv)+' مليون';$('oEx').textContent=ex+' مليون';$('oSe').textContent=se+' مليون';
+      const ct=cn*cvv,tot=br*av+on+ct+ex+se;
+      $('gVal').textContent=fm(tot);$('gArc').style.strokeDashoffset=Math.max(0,100-Math.min(100,tot/140*100));
+      
+      const v=$('gVer');if(tot>=100){v.textContent=tot>=100.05?`يتجاوز هدف 100 مليون بـ ${fm(tot-100)} مليون ✦`:'يحقق هدف 100 مليون ريال بالضبط ✦';v.className='verdict ok'}else{v.textContent=`تحتاج ${fm(100-tot)} مليون إضافية لبلوغ هدف 100 مليون`;v.className='verdict'}
+      $('dB2b').textContent=Math.round((ct+ex)/tot*100)+'%';$('dCagr').textContent='×'+Math.pow(tot/2.85,1/4).toFixed(1);
+      $('dTon').textContent=Math.round(tot*1e6/70/1000).toLocaleString('en-US')+' طن';$('dDay').textContent=Math.round(tot*1e6/365/1000).toLocaleString('en-US')+' ألف ريال'}
+    ids.forEach(i=>$(i).addEventListener('input',calc));$('mReset').addEventListener('click',()=>{ids.forEach(i=>$(i).value=def[i]);calc()});
+    calc();}
   }
 }
 
